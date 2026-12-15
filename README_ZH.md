@@ -2,7 +2,7 @@
 
 四电子八自旋轨道 CCSD 的射影次数为 **442,066**，一般复对称哈密顿量的 CC degree 为 **16,966,113**。这两个数回答不同问题。前者是一般线性截面的点数，后者是固定参考、参考系数归一化后非线性特征值方程的复根数。对于具有真实二体积分结构的八自旋轨道 CCSD，本轮没有求出精确根数。
 
-[English](README.md) · [证明目录](docs/README.md) · [修订记录](REVISIONS.md) · [八轨道交数证明](docs/CCSD_48.md) · [自旋适配单激发](docs/SPIN_ADAPTED.md) · [文献查重](LITERATURE.md) · [形式化范围](FORMAL.md) · [构建日志](results/lean-build.txt) · [复验记录](results/verification.json)
+[English](README.md) · [证明目录](docs/README_ZH.md) · [修订记录](REVISIONS.md) · [八轨道交数证明](docs/CCSD_48.md) · [自旋适配单激发](docs/SPIN_ADAPTED.md) · [文献查重](LITERATURE.md) · [形式化范围](FORMAL.md) · [构建日志](results/lean-build.txt) · [复验记录](results/verification.json)
 
 本项目是特征零研究稿，经过独立的 AI 辅助复核与修订，尚未经正式同行评审。Lean 核验了指定多项式恒等式、组合论证和交数算术；吹起、交叉理论、局部环与一般性论证仍须按文稿审阅。文献检索截至 2026-12-15，不保证全球优先权。
 
