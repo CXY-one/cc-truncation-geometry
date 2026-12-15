@@ -1,0 +1,9 @@
+* text=auto eol=lf
+# Preserve the original bytes of the hashed literature inputs.
+/sources/*.json -text whitespace=cr-at-eol
+/results/*.csv -text whitespace=cr-at-eol
+/results/*.json linguist-generated=true
+/results/*.csv linguist-generated=true
+/results/*.txt linguist-generated=true
+/lean/CCGeo/Loc*.lean linguist-generated=true
+/lean/CCGeo/Sums.lean linguist-generated=true

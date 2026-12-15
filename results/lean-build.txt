@@ -1,0 +1,283 @@
+$ lake --version
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+exit code = 0
+$ lean --version
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+exit code = 0
+$ lake --wfail build
+✔ [848/859] Built CCGeo.Identities
+✔ [850/859] Built CCGeo.Spin
+✔ [851/859] Built CCGeo.Counting
+✔ [852/859] Built CCGeo.Fixed
+✔ [853/859] Built CCGeo.Loc1
+✔ [854/859] Built CCGeo.Loc2
+✔ [855/859] Built CCGeo.Loc3
+✔ [856/859] Built CCGeo.Loc0
+✔ [857/859] Built CCGeo.Sums
+✔ [858/859] Built CCGeo
+Build completed successfully.
+exit code = 0
+$ lake env lean -DwarningAsError=true Inventory.lean
+module CCGeo.Identities
+theorem CCGeo.Identities CCGeo.veroneseSort true #[propext]
+theorem CCGeo.Identities CCGeo.liftedPlucker true #[propext, Quot.sound]
+theorem CCGeo.Identities CCGeo.nestedCross true #[propext, Quot.sound]
+theorem CCGeo.Identities CCGeo.rankDrop47 true #[]
+theorem CCGeo.Identities CCGeo.noCI4SD._proof_1 false #[propext, Quot.sound]
+theorem CCGeo.Identities CCGeo.rankOneQuad true #[propext, Quot.sound]
+theorem CCGeo.Identities CCGeo.cubicContraction true #[propext, Quot.sound]
+theorem CCGeo.Identities CCGeo.syzygy47 true #[propext, Quot.sound]
+theorem CCGeo.Identities CCGeo.pluckerFour true #[propext, Quot.sound]
+theorem CCGeo.Identities CCGeo.nestedSeparate true #[propext, Quot.sound]
+theorem CCGeo.Identities CCGeo.spinTwoPlane true #[propext, Quot.sound]
+theorem CCGeo.Identities CCGeo.ccsdFour true #[propext, Quot.sound]
+theorem CCGeo.Identities CCGeo.spinMixed true #[propext, Quot.sound]
+theorem CCGeo.Identities CCGeo.rankOneBoundary true #[propext, Quot.sound]
+theorem CCGeo.Identities CCGeo.ccsdThree true #[propext, Quot.sound]
+theorem CCGeo.Identities CCGeo.eulerThree true #[propext]
+theorem CCGeo.Identities CCGeo.ccdChain true #[propext]
+theorem CCGeo.Identities CCGeo.pf6_expansion true #[propext, Quot.sound]
+theorem CCGeo.Identities CCGeo.crossingBoundary true #[propext, Quot.sound]
+theorem CCGeo.Identities CCGeo.noCI4SD true #[propext, Quot.sound]
+module CCGeo.Counting
+theorem CCGeo.Counting CCGeo.Counting.ccdIdeal.eq_1 false #[]
+theorem CCGeo.Counting CCGeo.Counting.linearPrefix6._proof_3 false #[propext, Quot.sound]
+theorem CCGeo.Counting CCGeo.Counting.linearPrefix6._proof_2 false #[propext, Quot.sound]
+theorem CCGeo.Counting CCGeo.Counting.linearPrefix6._proof_1 false #[propext, Quot.sound]
+theorem CCGeo.Counting CCGeo.Counting.dualBounds._proof_1 false #[]
+theorem CCGeo.Counting CCGeo.Counting.noCI6 true #[propext, Quot.sound]
+theorem CCGeo.Counting CCGeo.Counting.stableGap._proof_2 false #[propext, Quot.sound]
+theorem CCGeo.Counting CCGeo.Counting.stableGap._proof_3 false #[propext, Quot.sound]
+theorem CCGeo.Counting CCGeo.Counting.noCI6._proof_2 false #[propext, Quot.sound]
+theorem CCGeo.Counting CCGeo.Counting.stableGap true #[propext, Quot.sound]
+theorem CCGeo.Counting CCGeo.Counting.ccsd47._proof_1 false #[]
+theorem CCGeo.Counting CCGeo.Counting.dualBounds true #[]
+theorem CCGeo.Counting CCGeo.Counting.quad_graph._proof_5 false #[propext, Quot.sound, Classical.choice]
+theorem CCGeo.Counting CCGeo.Counting.linearPrefix6 true #[propext, Quot.sound]
+theorem CCGeo.Counting CCGeo.Counting.ccd6_schur._proof_2 false #[propext, Quot.sound]
+theorem CCGeo.Counting CCGeo.Counting.rccd7 true #[propext]
+theorem CCGeo.Counting CCGeo.Counting.count55._proof_1 false #[propext]
+theorem CCGeo.Counting CCGeo.Counting.ccd6_schur._proof_1 false #[propext, Quot.sound]
+theorem CCGeo.Counting CCGeo.Counting.ccd6_schur true #[propext, Quot.sound]
+theorem CCGeo.Counting CCGeo.Counting.ccd6first true #[]
+theorem CCGeo.Counting CCGeo.Counting.noCI6._proof_1 false #[propext, Quot.sound]
+theorem CCGeo.Counting CCGeo.Counting.stableGap._proof_1 false #[propext, Quot.sound]
+theorem CCGeo.Counting CCGeo.Counting.stableGap._proof_4 false #[propext, Quot.sound]
+theorem CCGeo.Counting CCGeo.Counting.degree47 true #[]
+theorem CCGeo.Counting CCGeo.Counting.quad_graph true #[propext, Quot.sound, Classical.choice]
+theorem CCGeo.Counting CCGeo.Counting.sum_twos._proof_1 false #[propext, Quot.sound, Classical.choice]
+theorem CCGeo.Counting CCGeo.Counting.sum_twos true #[propext, Quot.sound, Classical.choice]
+theorem CCGeo.Counting CCGeo.Counting.count55 true #[propext]
+theorem CCGeo.Counting CCGeo.Counting.rccd7._proof_1 false #[propext]
+theorem CCGeo.Counting CCGeo.Counting.degree47._proof_1 false #[]
+theorem CCGeo.Counting CCGeo.Counting.quad_graph._proof_3 false #[propext, Quot.sound, Classical.choice]
+theorem CCGeo.Counting CCGeo.Counting.quad_graph._proof_2 false #[propext, Quot.sound, Classical.choice]
+theorem CCGeo.Counting CCGeo.Counting.ccd6first._proof_1 false #[]
+theorem CCGeo.Counting CCGeo.Counting.ccsd47 true #[]
+theorem CCGeo.Counting CCGeo.Counting.rccdBase true #[propext]
+theorem CCGeo.Counting CCGeo.Counting.quad_graph._proof_4 false #[propext, Quot.sound, Classical.choice]
+theorem CCGeo.Counting CCGeo.Counting.quad_graph._proof_1 false #[propext, Quot.sound, Classical.choice]
+module CCGeo.Spin
+theorem CCGeo.Spin CCGeo.Spin.slice true #[propext, Quot.sound]
+theorem CCGeo.Spin CCGeo.Spin.pencil620 true #[propext]
+theorem CCGeo.Spin CCGeo.Spin.discC true #[propext, Quot.sound]
+theorem CCGeo.Spin CCGeo.Spin.smallPhysical._proof_4 false #[propext]
+theorem CCGeo.Spin CCGeo.Spin.auxiliary true #[propext, Quot.sound]
+theorem CCGeo.Spin CCGeo.Spin.pencil998 true #[propext]
+theorem CCGeo.Spin CCGeo.Spin.diagonal true #[propext, Quot.sound]
+theorem CCGeo.Spin CCGeo.Spin.mixedAlt true #[propext, Quot.sound]
+theorem CCGeo.Spin CCGeo.Spin.discB true #[propext, Quot.sound]
+theorem CCGeo.Spin CCGeo.Spin.pencil998._proof_4 false #[propext]
+theorem CCGeo.Spin CCGeo.Spin.pfAlt true #[propext, Quot.sound]
+theorem CCGeo.Spin CCGeo.Spin.pencil620._proof_4 false #[propext]
+theorem CCGeo.Spin CCGeo.Spin.degreeRCCSD._proof_4 false #[propext]
+theorem CCGeo.Spin CCGeo.Spin.partialFraction true #[propext, Quot.sound]
+theorem CCGeo.Spin CCGeo.Spin.A._proof_1 false #[]
+theorem CCGeo.Spin CCGeo.Spin.B._proof_3 false #[]
+theorem CCGeo.Spin CCGeo.Spin.discA true #[propext, Quot.sound]
+theorem CCGeo.Spin CCGeo.Spin.uniqueSquare true #[propext, Quot.sound]
+theorem CCGeo.Spin CCGeo.Spin.degreeRCCSD true #[propext]
+theorem CCGeo.Spin CCGeo.Spin.smallPhysical true #[propext]
+theorem CCGeo.Spin CCGeo.Spin.A._proof_2 false #[]
+theorem CCGeo.Spin CCGeo.Spin.polarizedQuadratic true #[propext, Quot.sound]
+theorem CCGeo.Spin CCGeo.Spin.sliceTrace true #[propext, Quot.sound]
+module CCGeo.Fixed
+theorem CCGeo.Fixed CCGeo.Fixed.count._proof_1 false #[]
+theorem CCGeo.Fixed CCGeo.Fixed.denominators._proof_1 false #[]
+theorem CCGeo.Fixed CCGeo.Fixed.Seg.mk.injEq false #[propext]
+theorem CCGeo.Fixed CCGeo.Fixed.Seg.mk.inj false #[]
+theorem CCGeo.Fixed CCGeo.Fixed.count true #[]
+theorem CCGeo.Fixed CCGeo.Fixed.Seg.mk.sizeOf_spec false #[]
+theorem CCGeo.Fixed CCGeo.Fixed.Pt.mk.injEq false #[propext]
+theorem CCGeo.Fixed CCGeo.Fixed.denominators true #[]
+theorem CCGeo.Fixed CCGeo.Fixed.Pt.mk.inj false #[]
+theorem CCGeo.Fixed CCGeo.Fixed.Pt.mk.sizeOf_spec false #[]
+module CCGeo.Loc0
+theorem CCGeo.Loc0 CCGeo.Fixed.g12._proof_1 false #[]
+theorem CCGeo.Loc0 CCGeo.Fixed.t0._proof_1 false #[]
+theorem CCGeo.Loc0 CCGeo.Fixed.g4._proof_1 false #[]
+theorem CCGeo.Loc0 CCGeo.Fixed.g4 true #[]
+theorem CCGeo.Loc0 CCGeo.Fixed.t8 true #[]
+theorem CCGeo.Loc0 CCGeo.Fixed.t12 true #[]
+theorem CCGeo.Loc0 CCGeo.Fixed.g12 true #[]
+theorem CCGeo.Loc0 CCGeo.Fixed.t4 true #[]
+theorem CCGeo.Loc0 CCGeo.Fixed.t0 true #[]
+theorem CCGeo.Loc0 CCGeo.Fixed.g16._proof_1 false #[]
+theorem CCGeo.Loc0 CCGeo.Fixed.g16 true #[]
+theorem CCGeo.Loc0 CCGeo.Fixed.t4._proof_1 false #[]
+theorem CCGeo.Loc0 CCGeo.Fixed.t8._proof_1 false #[]
+theorem CCGeo.Loc0 CCGeo.Fixed.t12._proof_1 false #[]
+theorem CCGeo.Loc0 CCGeo.Fixed.t16 true #[]
+theorem CCGeo.Loc0 CCGeo.Fixed.g8 true #[]
+theorem CCGeo.Loc0 CCGeo.Fixed.t16._proof_1 false #[]
+theorem CCGeo.Loc0 CCGeo.Fixed.g8._proof_1 false #[]
+module CCGeo.Loc1
+theorem CCGeo.Loc1 CCGeo.Fixed.t1 true #[]
+theorem CCGeo.Loc1 CCGeo.Fixed.g1._proof_1 false #[]
+theorem CCGeo.Loc1 CCGeo.Fixed.g1 true #[]
+theorem CCGeo.Loc1 CCGeo.Fixed.g5 true #[]
+theorem CCGeo.Loc1 CCGeo.Fixed.t13 true #[]
+theorem CCGeo.Loc1 CCGeo.Fixed.g13._proof_1 false #[]
+theorem CCGeo.Loc1 CCGeo.Fixed.t9 true #[]
+theorem CCGeo.Loc1 CCGeo.Fixed.t1._proof_1 false #[]
+theorem CCGeo.Loc1 CCGeo.Fixed.g5._proof_1 false #[]
+theorem CCGeo.Loc1 CCGeo.Fixed.t13._proof_1 false #[]
+theorem CCGeo.Loc1 CCGeo.Fixed.t5._proof_1 false #[]
+theorem CCGeo.Loc1 CCGeo.Fixed.g9._proof_1 false #[]
+theorem CCGeo.Loc1 CCGeo.Fixed.g9 true #[]
+theorem CCGeo.Loc1 CCGeo.Fixed.g13 true #[]
+theorem CCGeo.Loc1 CCGeo.Fixed.t9._proof_1 false #[]
+theorem CCGeo.Loc1 CCGeo.Fixed.t5 true #[]
+module CCGeo.Loc2
+theorem CCGeo.Loc2 CCGeo.Fixed.g6 true #[]
+theorem CCGeo.Loc2 CCGeo.Fixed.g2._proof_1 false #[]
+theorem CCGeo.Loc2 CCGeo.Fixed.g6._proof_1 false #[]
+theorem CCGeo.Loc2 CCGeo.Fixed.g14 true #[]
+theorem CCGeo.Loc2 CCGeo.Fixed.g14._proof_1 false #[]
+theorem CCGeo.Loc2 CCGeo.Fixed.g2 true #[]
+theorem CCGeo.Loc2 CCGeo.Fixed.t10._proof_1 false #[]
+theorem CCGeo.Loc2 CCGeo.Fixed.t10 true #[]
+theorem CCGeo.Loc2 CCGeo.Fixed.t14._proof_1 false #[]
+theorem CCGeo.Loc2 CCGeo.Fixed.t6._proof_1 false #[]
+theorem CCGeo.Loc2 CCGeo.Fixed.t2._proof_1 false #[]
+theorem CCGeo.Loc2 CCGeo.Fixed.t2 true #[]
+theorem CCGeo.Loc2 CCGeo.Fixed.t6 true #[]
+theorem CCGeo.Loc2 CCGeo.Fixed.g10 true #[]
+theorem CCGeo.Loc2 CCGeo.Fixed.t14 true #[]
+theorem CCGeo.Loc2 CCGeo.Fixed.g10._proof_1 false #[]
+module CCGeo.Loc3
+theorem CCGeo.Loc3 CCGeo.Fixed.t3._proof_1 false #[]
+theorem CCGeo.Loc3 CCGeo.Fixed.t7._proof_1 false #[]
+theorem CCGeo.Loc3 CCGeo.Fixed.g11 true #[]
+theorem CCGeo.Loc3 CCGeo.Fixed.g3._proof_1 false #[]
+theorem CCGeo.Loc3 CCGeo.Fixed.g3 true #[]
+theorem CCGeo.Loc3 CCGeo.Fixed.g7 true #[]
+theorem CCGeo.Loc3 CCGeo.Fixed.t7 true #[]
+theorem CCGeo.Loc3 CCGeo.Fixed.t11._proof_1 false #[]
+theorem CCGeo.Loc3 CCGeo.Fixed.g15._proof_1 false #[]
+theorem CCGeo.Loc3 CCGeo.Fixed.g15 true #[]
+theorem CCGeo.Loc3 CCGeo.Fixed.t15 true #[]
+theorem CCGeo.Loc3 CCGeo.Fixed.g7._proof_1 false #[]
+theorem CCGeo.Loc3 CCGeo.Fixed.g11._proof_1 false #[]
+theorem CCGeo.Loc3 CCGeo.Fixed.t3 true #[]
+theorem CCGeo.Loc3 CCGeo.Fixed.t11 true #[]
+theorem CCGeo.Loc3 CCGeo.Fixed.t15._proof_1 false #[]
+module CCGeo.Sums
+theorem CCGeo.Sums CCGeo.Fixed.other48._proof_1 false #[]
+theorem CCGeo.Sums CCGeo.Fixed.degree48 true #[]
+theorem CCGeo.Sums CCGeo.Fixed.other48 true #[]
+theorem CCGeo.Sums CCGeo.Fixed.ccsd48._proof_1 false #[]
+theorem CCGeo.Sums CCGeo.Fixed.ccsd48 true #[]
+theorem CCGeo.Sums CCGeo.Fixed.degree48._proof_1 false #[]
+module CCGeo
+exit code = 0
+$ lake env lean -DwarningAsError=true Audit.lean
+'CCGeo.Counting.ccd6_schur' depends on axioms: [propext, Quot.sound]
+'CCGeo.Counting.noCI6' depends on axioms: [propext, Quot.sound]
+'CCGeo.Counting.linearPrefix6' depends on axioms: [propext, Quot.sound]
+'CCGeo.Counting.ccd6first' does not depend on any axioms
+'CCGeo.Counting.sum_twos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CCGeo.Counting.quad_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CCGeo.Counting.count55' depends on axioms: [propext]
+'CCGeo.Counting.degree47' does not depend on any axioms
+'CCGeo.Counting.ccsd47' does not depend on any axioms
+'CCGeo.Counting.rccdBase' depends on axioms: [propext]
+'CCGeo.Counting.rccd7' depends on axioms: [propext]
+'CCGeo.Counting.dualBounds' does not depend on any axioms
+'CCGeo.Counting.stableGap' depends on axioms: [propext, Quot.sound]
+'CCGeo.Fixed.count' does not depend on any axioms
+'CCGeo.Fixed.denominators' does not depend on any axioms
+'CCGeo.ccsdThree' depends on axioms: [propext, Quot.sound]
+'CCGeo.ccsdFour' depends on axioms: [propext, Quot.sound]
+'CCGeo.cubicContraction' depends on axioms: [propext, Quot.sound]
+'CCGeo.eulerThree' depends on axioms: [propext]
+'CCGeo.rankOneBoundary' depends on axioms: [propext, Quot.sound]
+'CCGeo.crossingBoundary' depends on axioms: [propext, Quot.sound]
+'CCGeo.ccdChain' depends on axioms: [propext]
+'CCGeo.pf6_expansion' depends on axioms: [propext, Quot.sound]
+'CCGeo.spinTwoPlane' depends on axioms: [propext, Quot.sound]
+'CCGeo.spinMixed' depends on axioms: [propext, Quot.sound]
+'CCGeo.syzygy47' depends on axioms: [propext, Quot.sound]
+'CCGeo.rankDrop47' does not depend on any axioms
+'CCGeo.veroneseSort' depends on axioms: [propext]
+'CCGeo.pluckerFour' depends on axioms: [propext, Quot.sound]
+'CCGeo.liftedPlucker' depends on axioms: [propext, Quot.sound]
+'CCGeo.rankOneQuad' depends on axioms: [propext, Quot.sound]
+'CCGeo.nestedCross' depends on axioms: [propext, Quot.sound]
+'CCGeo.nestedSeparate' depends on axioms: [propext, Quot.sound]
+'CCGeo.noCI4SD' depends on axioms: [propext, Quot.sound]
+'CCGeo.Fixed.t0' does not depend on any axioms
+'CCGeo.Fixed.t4' does not depend on any axioms
+'CCGeo.Fixed.g4' does not depend on any axioms
+'CCGeo.Fixed.t8' does not depend on any axioms
+'CCGeo.Fixed.g8' does not depend on any axioms
+'CCGeo.Fixed.t12' does not depend on any axioms
+'CCGeo.Fixed.g12' does not depend on any axioms
+'CCGeo.Fixed.t16' does not depend on any axioms
+'CCGeo.Fixed.g16' does not depend on any axioms
+'CCGeo.Fixed.t1' does not depend on any axioms
+'CCGeo.Fixed.g1' does not depend on any axioms
+'CCGeo.Fixed.t5' does not depend on any axioms
+'CCGeo.Fixed.g5' does not depend on any axioms
+'CCGeo.Fixed.t9' does not depend on any axioms
+'CCGeo.Fixed.g9' does not depend on any axioms
+'CCGeo.Fixed.t13' does not depend on any axioms
+'CCGeo.Fixed.g13' does not depend on any axioms
+'CCGeo.Fixed.t2' does not depend on any axioms
+'CCGeo.Fixed.g2' does not depend on any axioms
+'CCGeo.Fixed.t6' does not depend on any axioms
+'CCGeo.Fixed.g6' does not depend on any axioms
+'CCGeo.Fixed.t10' does not depend on any axioms
+'CCGeo.Fixed.g10' does not depend on any axioms
+'CCGeo.Fixed.t14' does not depend on any axioms
+'CCGeo.Fixed.g14' does not depend on any axioms
+'CCGeo.Fixed.t3' does not depend on any axioms
+'CCGeo.Fixed.g3' does not depend on any axioms
+'CCGeo.Fixed.t7' does not depend on any axioms
+'CCGeo.Fixed.g7' does not depend on any axioms
+'CCGeo.Fixed.t11' does not depend on any axioms
+'CCGeo.Fixed.g11' does not depend on any axioms
+'CCGeo.Fixed.t15' does not depend on any axioms
+'CCGeo.Fixed.g15' does not depend on any axioms
+'CCGeo.Spin.slice' depends on axioms: [propext, Quot.sound]
+'CCGeo.Spin.sliceTrace' depends on axioms: [propext, Quot.sound]
+'CCGeo.Spin.mixedAlt' depends on axioms: [propext, Quot.sound]
+'CCGeo.Spin.pfAlt' depends on axioms: [propext, Quot.sound]
+'CCGeo.Spin.uniqueSquare' depends on axioms: [propext, Quot.sound]
+'CCGeo.Spin.discA' depends on axioms: [propext, Quot.sound]
+'CCGeo.Spin.discB' depends on axioms: [propext, Quot.sound]
+'CCGeo.Spin.discC' depends on axioms: [propext, Quot.sound]
+'CCGeo.Spin.partialFraction' depends on axioms: [propext, Quot.sound]
+'CCGeo.Spin.diagonal' depends on axioms: [propext, Quot.sound]
+'CCGeo.Spin.auxiliary' depends on axioms: [propext, Quot.sound]
+'CCGeo.Spin.polarizedQuadratic' depends on axioms: [propext, Quot.sound]
+'CCGeo.Spin.smallPhysical' depends on axioms: [propext]
+'CCGeo.Spin.pencil620' depends on axioms: [propext]
+'CCGeo.Spin.pencil998' depends on axioms: [propext]
+'CCGeo.Spin.degreeRCCSD' depends on axioms: [propext]
+'CCGeo.Fixed.degree48' does not depend on any axioms
+'CCGeo.Fixed.ccsd48' does not depend on any axioms
+'CCGeo.Fixed.other48' does not depend on any axioms
+exit code = 0
+Lean environment: 10 modules, 162 theorems, 76 auxiliary declarations. Audit.lean unchanged.
+PASS | 86 theorems | project warnings 0 | sorry 0 | nonstandard axioms 0

@@ -1,0 +1,38 @@
+{
+  "two_plane_Q": "-4*a*f + 8*b*e - 4*c*d + 2*p*t - 2*u**2 + 2*u*v - 2*v**2",
+  "slice_identity": true,
+  "finite_examples": [
+    {
+      "n": 3,
+      "wedge": 3,
+      "mixed_source": 9,
+      "mixed_quotient": 5,
+      "square_source": 6,
+      "square_quotient": 0
+    },
+    {
+      "n": 4,
+      "wedge": 6,
+      "mixed_source": 24,
+      "mixed_quotient": 16,
+      "square_source": 21,
+      "square_quotient": 10
+    },
+    {
+      "n": 5,
+      "wedge": 10,
+      "mixed_source": 50,
+      "mixed_quotient": 35,
+      "square_source": 55,
+      "square_quotient": 35
+    },
+    {
+      "n": 6,
+      "wedge": 15,
+      "mixed_source": 90,
+      "mixed_quotient": 64,
+      "square_source": 120,
+      "square_quotient": 84
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+[
+  {
+    "k": "oa-web-FS",
+    "url": "https://openalex.org/works/W7125738820",
+    "status": 200,
+    "bytes": 5880
+  },
+  {
+    "k": "oa-references-FS",
+    "url": "https://openalex.org/works?filter=cites:W7125738820",
+    "status": 403,
+    "bytes": 2053
+  },
+  {
+    "k": "oa-summary-FS",
+    "url": "https://openalex.org/W7125738820",
+    "status": 200,
+    "bytes": 5880
+  },
+  {
+    "k": "citations-FS",
+    "url": "https://opencitations.net/index/api/v2/citations/doi:10.48550/arxiv.2601.16646",
+    "status": 200,
+    "bytes": 2
+  },
+  {
+    "k": "arxivlabs-FS",
+    "url": "https://arxiv.org/html/2601.16646v3",
+    "status": 200,
+    "bytes": 728514
+  },
+  {
+    "k": "alphaxiv-FS",
+    "url": "https://www.alphaxiv.org/abs/2601.16646",
+    "status": 200,
+    "bytes": 135931
+  },
+  {
+    "k": "europepmc-FS",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.48550/arXiv.2601.16646&format=json",
+    "status": "<class 'requests.exceptions.ReadTimeout'>"
+  },
+  {
+    "k": "commercial-FS",
+    "url": "https://api.openalex.org/works?filter=cites:W7125738820&per-page=25&select=id,title,doi",
+    "status": 429,
+    "bytes": 826
+  },
+  {
+    "k": "arxivsearchid-FS",
+    "url": "https://arxiv.org/search/?query=2601.16646&searchtype=all&source=header",
+    "status": 200,
+    "bytes": 41111
+  },
+  {
+    "k": "git-search-FS",
+    "url": "https://api.github.com/search/repositories?q=2601.16646+in:readme&per_page=100",
+    "status": 200,
+    "bytes": 186269
+  },
+  {
+    "k": "oa-web-FGNP",
+    "url": "https://openalex.org/works/W7130574024",
+    "status": 200,
+    "bytes": 5880
+  },
+  {
+    "k": "oa-references-FGNP",
+    "url": "https://openalex.org/works?filter=cites:W7130574024",
+    "status": 403,
+    "bytes": 2053
+  },
+  {
+    "k": "oa-summary-FGNP",
+    "url": "https://openalex.org/W7130574024",
+    "status": 200,
+    "bytes": 87970
+  },
+  {
+    "k": "citations-FGNP",
+    "url": "https://opencitations.net/index/api/v2/citations/doi:10.48550/arxiv.2602.16580",
+    "status": 200,
+    "bytes": 2
+  },
+  {
+    "k": "arxivlabs-FGNP",
+    "url": "https://arxiv.org/html/2602.16580v2",
+    "status": 200,
+    "bytes": 805054
+  },
+  {
+    "k": "alphaxiv-FGNP",
+    "url": "https://www.alphaxiv.org/abs/2602.16580",
+    "status": 200,
+    "bytes": 171566
+  },
+  {
+    "k": "europepmc-FGNP",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.48550/arXiv.2602.16580&format=json",
+    "status": "<class 'requests.exceptions.ReadTimeout'>"
+  },
+  {
+    "k": "commercial-FGNP",
+    "url": "https://api.openalex.org/works?filter=cites:W7130574024&per-page=25&select=id,title,doi",
+    "status": 429,
+    "bytes": 826
+  },
+  {
+    "k": "arxivsearchid-FGNP",
+    "url": "https://arxiv.org/search/?query=2602.16580&searchtype=all&source=header",
+    "status": 200,
+    "bytes": 41728
+  },
+  {
+    "k": "git-search-FGNP",
+    "url": "https://api.github.com/search/repositories?q=2602.16580+in:readme&per_page=100",
+    "status": 200,
+    "bytes": 175194
+  },
+  {
+    "k": "tangle-prs",
+    "url": "https://api.github.com/repos/tangle-solve/problem-e4fbe0ca-4a78-475d-8519-17279467b208/pulls?state=all",
+    "status": 200,
+    "bytes": 2
+  },
+  {
+    "k": "tangle-contents",
+    "url": "https://api.github.com/repos/tangle-solve/problem-e4fbe0ca-4a78-475d-8519-17279467b208/contents",
+    "status": 200,
+    "bytes": 1010
+  },
+  {
+    "k": "nonlinearmis",
+    "url": "https://www.mis.mpg.de/nonlinear-algebra/publications-1",
+    "status": 200,
+    "bytes": 5758786
+  },
+  {
+    "k": "mathrepoIndex",
+    "url": "https://mathrepo.mis.mpg.de/searchindex.js",
+    "status": 200,
+    "bytes": 862844
+  }
+]

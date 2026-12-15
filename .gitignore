@@ -1,0 +1,29 @@
+# Workspace-only assets and prior snapshots
+/notes/
+/sources/*
+!/sources/antonyan94.json
+!/sources/extra_sources.json
+!/sources/extra_queries.json
+!/sources/search_citations.json
+/*.zip
+/*.zip.sha256
+/GITHUB_UPLOAD.md
+/AUDIT_REPORT_GPT-6.md
+
+# Dependencies and machine-local logs
+/lean/.lake/
+/results/lean-packages-copy.log
+/results/*-log.txt
+/results/*-build.txt
+!/results/lean-build.txt
+!/results/rccd-exact-build.txt
+!/results/rccsd-resultant-build.txt
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

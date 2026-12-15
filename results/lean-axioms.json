@@ -1,0 +1,209 @@
+{
+  "CCGeo.Counting.ccd6_schur": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.Counting.noCI6": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.Counting.linearPrefix6": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.Counting.ccd6first": [],
+  "CCGeo.Counting.sum_twos": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "CCGeo.Counting.quad_graph": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "CCGeo.Counting.count55": [
+    "propext"
+  ],
+  "CCGeo.Counting.degree47": [],
+  "CCGeo.Counting.ccsd47": [],
+  "CCGeo.Counting.rccdBase": [
+    "propext"
+  ],
+  "CCGeo.Counting.rccd7": [
+    "propext"
+  ],
+  "CCGeo.Counting.dualBounds": [],
+  "CCGeo.Counting.stableGap": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.Fixed.count": [],
+  "CCGeo.Fixed.denominators": [],
+  "CCGeo.ccsdThree": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.ccsdFour": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.cubicContraction": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.eulerThree": [
+    "propext"
+  ],
+  "CCGeo.rankOneBoundary": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.crossingBoundary": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.ccdChain": [
+    "propext"
+  ],
+  "CCGeo.pf6_expansion": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.spinTwoPlane": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.spinMixed": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.syzygy47": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.rankDrop47": [],
+  "CCGeo.veroneseSort": [
+    "propext"
+  ],
+  "CCGeo.pluckerFour": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.liftedPlucker": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.rankOneQuad": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.nestedCross": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.nestedSeparate": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.noCI4SD": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.Fixed.t0": [],
+  "CCGeo.Fixed.t4": [],
+  "CCGeo.Fixed.g4": [],
+  "CCGeo.Fixed.t8": [],
+  "CCGeo.Fixed.g8": [],
+  "CCGeo.Fixed.t12": [],
+  "CCGeo.Fixed.g12": [],
+  "CCGeo.Fixed.t16": [],
+  "CCGeo.Fixed.g16": [],
+  "CCGeo.Fixed.t1": [],
+  "CCGeo.Fixed.g1": [],
+  "CCGeo.Fixed.t5": [],
+  "CCGeo.Fixed.g5": [],
+  "CCGeo.Fixed.t9": [],
+  "CCGeo.Fixed.g9": [],
+  "CCGeo.Fixed.t13": [],
+  "CCGeo.Fixed.g13": [],
+  "CCGeo.Fixed.t2": [],
+  "CCGeo.Fixed.g2": [],
+  "CCGeo.Fixed.t6": [],
+  "CCGeo.Fixed.g6": [],
+  "CCGeo.Fixed.t10": [],
+  "CCGeo.Fixed.g10": [],
+  "CCGeo.Fixed.t14": [],
+  "CCGeo.Fixed.g14": [],
+  "CCGeo.Fixed.t3": [],
+  "CCGeo.Fixed.g3": [],
+  "CCGeo.Fixed.t7": [],
+  "CCGeo.Fixed.g7": [],
+  "CCGeo.Fixed.t11": [],
+  "CCGeo.Fixed.g11": [],
+  "CCGeo.Fixed.t15": [],
+  "CCGeo.Fixed.g15": [],
+  "CCGeo.Spin.slice": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.Spin.sliceTrace": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.Spin.mixedAlt": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.Spin.pfAlt": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.Spin.uniqueSquare": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.Spin.discA": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.Spin.discB": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.Spin.discC": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.Spin.partialFraction": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.Spin.diagonal": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.Spin.auxiliary": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.Spin.polarizedQuadratic": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CCGeo.Spin.smallPhysical": [
+    "propext"
+  ],
+  "CCGeo.Spin.pencil620": [
+    "propext"
+  ],
+  "CCGeo.Spin.pencil998": [
+    "propext"
+  ],
+  "CCGeo.Spin.degreeRCCSD": [
+    "propext"
+  ],
+  "CCGeo.Fixed.degree48": [],
+  "CCGeo.Fixed.ccsd48": [],
+  "CCGeo.Fixed.other48": []
+}

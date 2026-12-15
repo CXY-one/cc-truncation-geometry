@@ -1,0 +1,83 @@
+[
+  {
+    "k": 1,
+    "m": 2,
+    "variables": 3,
+    "basis": 1,
+    "terms": 2,
+    "max_terms": 2,
+    "direct_expansion": true
+  },
+  {
+    "k": 1,
+    "m": 3,
+    "variables": 6,
+    "basis": 6,
+    "terms": 12,
+    "max_terms": 2,
+    "direct_expansion": true
+  },
+  {
+    "k": 1,
+    "m": 4,
+    "variables": 10,
+    "basis": 20,
+    "terms": 40,
+    "max_terms": 2,
+    "direct_expansion": true
+  },
+  {
+    "k": 1,
+    "m": 5,
+    "variables": 15,
+    "basis": 50,
+    "terms": 100,
+    "max_terms": 2,
+    "direct_expansion": true
+  },
+  {
+    "k": 2,
+    "m": 4,
+    "variables": 20,
+    "basis": 105,
+    "terms": 236,
+    "max_terms": 4,
+    "direct_expansion": true
+  },
+  {
+    "k": 2,
+    "m": 5,
+    "variables": 50,
+    "basis": 785,
+    "terms": 1905,
+    "max_terms": 5,
+    "direct_expansion": true
+  },
+  {
+    "k": 2,
+    "m": 6,
+    "variables": 105,
+    "basis": 3801,
+    "terms": 9780,
+    "max_terms": 7,
+    "direct_expansion": true
+  },
+  {
+    "k": 2,
+    "m": 7,
+    "variables": 196,
+    "basis": 14014,
+    "terms": 37806,
+    "max_terms": 8,
+    "direct_expansion": true
+  },
+  {
+    "k": 3,
+    "m": 6,
+    "variables": 175,
+    "basis": 11284,
+    "terms": 32829,
+    "max_terms": 13,
+    "direct_expansion": true
+  }
+]

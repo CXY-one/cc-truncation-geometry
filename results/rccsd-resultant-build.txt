@@ -1,0 +1,27 @@
+witness e3a7fd387e426c77887ae3532cc8e343262265015c680794869bc35e86754ea1
+diagonal determinant 1329227995784915872903807060280344576
+exceptional D 14931*x^9 + 2427864*x^8 + 138244152*x^7 + 1975106500*x^6 + (-91958254280)*x^5 + (-3243488452240)*x^4 + (-18720430691200)*x^3 + 229051573742976*x^2 + 1846218895780096*x + 7541628164868864
+sample 0 80 2.6
+sample 0 160 4.2
+sample 0 240 6.3
+sample 0 320 7.6
+sample 0 400 11.5
+sample 0 480 14.8
+sample 0 560 19.4
+sample 0 640 22.9
+full degree 638
+sample 1 80 29.0
+sample 1 160 32.0
+sample 1 240 36.3
+sample 1 320 38.9
+sample 1 400 42.9
+sample 1 480 45.9
+sample 1 560 50.4
+sample 1 640 53.6
+full degree 638
+mode 0 resultant degree 638 residual 620 coefficient bits 3688
+gcd with derivative 0 gcd with D 0
+mode 1 resultant degree 638 residual 620 coefficient bits 3690
+gcd with derivative 0 gcd with D 0
+residual gcd 0
+SUCCESS, exact rational computation 55.07

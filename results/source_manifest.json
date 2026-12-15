@@ -1,0 +1,769 @@
+{
+  "search_date": "2026-12-15",
+  "items": [
+    {
+      "name": "1008.4749.pdf",
+      "bytes": 306819,
+      "sha256": "1f4ac59b9115cdf1b9f455738ffc7205965ec2d3d6914c0084f6e8571193262b",
+      "url": "https://arxiv.org/pdf/1008.4749"
+    },
+    {
+      "name": "1008.4749.txt",
+      "bytes": 56668,
+      "sha256": "15ea435a9bb7719073163fe95c2a5e6464ad613f4ec5b390deedb8b69810005f",
+      "extracted_from": "1008.4749.pdf"
+    },
+    {
+      "name": "2205.09741v3.pdf",
+      "bytes": 646833,
+      "sha256": "1953e0d4e8c6f84514f8b208aef52e1e7939decd3a8e35c0c369bd04f32af3d3",
+      "url": "https://arxiv.org/pdf/2205.09741v3"
+    },
+    {
+      "name": "2205.09741v3.txt",
+      "bytes": 65406,
+      "sha256": "d3765b7bddec43e1efe2ff8b030cf25df6337d31d7532522caea329e712c83af",
+      "extracted_from": "2205.09741v3.pdf"
+    },
+    {
+      "name": "2308.05258.html",
+      "bytes": 39629,
+      "sha256": "4ceee1646180df2d7fde1f6ffb59b92d4578ca1e2794197a24ca98fce779d40a",
+      "url": "https://arxiv.org/abs/2308.05258v2"
+    },
+    {
+      "name": "2308.05258.pdf",
+      "bytes": 909113,
+      "sha256": "6cc7ad3521b2fe785cb8c46593c994bce096dd621ac6e4d21036de7473afbeeb",
+      "url": "https://arxiv.org/pdf/2308.05258v2"
+    },
+    {
+      "name": "2308.05258.txt",
+      "bytes": 87542,
+      "sha256": "6bf6312e4219edd827a1a14c997b67067888764d1af307c562736752e4bc8c0d",
+      "extracted_from": "2308.05258.pdf"
+    },
+    {
+      "name": "2310.15474.html",
+      "bytes": 39161,
+      "sha256": "6bffba25daa14e426c752391f1021ec54158d7f98498baef08cf064c99c5da59",
+      "url": "https://arxiv.org/abs/2310.15474v2"
+    },
+    {
+      "name": "2310.15474.pdf",
+      "bytes": 211432,
+      "sha256": "095faac7c39287344bc0f3e49a63f4532a6bde098fd315b10f3f4e4215e4d5f5",
+      "url": "https://arxiv.org/pdf/2310.15474v2"
+    },
+    {
+      "name": "2310.15474.txt",
+      "bytes": 44916,
+      "sha256": "6e53b1c4ae8becdb70ae233933f12073978a71df86ad13e8d0c1757f08894ca9",
+      "extracted_from": "2310.15474.pdf"
+    },
+    {
+      "name": "2403.10074.pdf",
+      "bytes": 274463,
+      "sha256": "6884d745048ae3a68a24ff220301284c1a946954b5ba5f0711b58dc1296015a5",
+      "url": "https://arxiv.org/pdf/2403.10074"
+    },
+    {
+      "name": "2403.10074.txt",
+      "bytes": 52510,
+      "sha256": "fdee6c7fa74fff7060c13c38432bc21297e14d30a9cc92fd37f3fe66aba25aa2",
+      "extracted_from": "2403.10074.pdf"
+    },
+    {
+      "name": "2405.12238.pdf",
+      "bytes": 2815822,
+      "sha256": "ee98701e7d978936d6a7a3e51adbeb553eabc917b27e2add5d09892f360b1cd9",
+      "url": "https://arxiv.org/pdf/2405.12238"
+    },
+    {
+      "name": "2405.12238.txt",
+      "bytes": 68542,
+      "sha256": "cae1c3bd9fa53a91f1037a2c453af605a7ffc936493a97a1c00ef228e9ad594d",
+      "extracted_from": "2405.12238.pdf"
+    },
+    {
+      "name": "2505.17276.html",
+      "bytes": 41799,
+      "sha256": "6e8a88d10ad534014d66f118856a4c30f5da2b66e8527dc464856e5d4770b5c0",
+      "url": "https://arxiv.org/abs/2505.17276v2"
+    },
+    {
+      "name": "2505.17276.pdf",
+      "bytes": 580338,
+      "sha256": "debe1e66dce9f534457aee12701f460ede0682d9ca6581e799dbaaab7d8b295b",
+      "url": "https://arxiv.org/pdf/2505.17276v2"
+    },
+    {
+      "name": "2505.17276.txt",
+      "bytes": 102033,
+      "sha256": "9b21851677c14ef630e9edbb0b56d14b80b77a9fecd1dfcb57bf794b0ee727c1",
+      "extracted_from": "2505.17276.pdf"
+    },
+    {
+      "name": "2506.06264.pdf",
+      "bytes": 666769,
+      "sha256": "eb929c003b4de302f8685be575888708e89f454dd2507931156c4a775b4d6e21",
+      "url": "https://arxiv.org/pdf/2506.06264"
+    },
+    {
+      "name": "2506.06264.txt",
+      "bytes": 55943,
+      "sha256": "ccf51d61526cd1dd86d998eaff23fd6ce7a0ba0aaf3fad21cc79b13ad7245431",
+      "extracted_from": "2506.06264.pdf"
+    },
+    {
+      "name": "2512.20414.pdf",
+      "bytes": 4788958,
+      "sha256": "82267fa92ac497128ea4c25fdb37edb5fa860b44ee0a323af5d12483c12447ae",
+      "url": "https://arxiv.org/pdf/2512.20414"
+    },
+    {
+      "name": "2512.20414.txt",
+      "bytes": 40564,
+      "sha256": "d5f3c79b561dfba87aab2e76d673b936ee5e9fab890bd0d3c5d2ee29bbf6a853",
+      "extracted_from": "2512.20414.pdf"
+    },
+    {
+      "name": "2601.06295.pdf",
+      "bytes": 410732,
+      "sha256": "16770b89753bd1b0f88ff1c80a311c746950929e1f9314425284eb6875c719b2",
+      "url": "https://arxiv.org/pdf/2601.06295v2"
+    },
+    {
+      "name": "2601.06295.txt",
+      "bytes": 45695,
+      "sha256": "5de4a99234ff4afcf21845dd11327871879bfdfb7a4ce7d9b315c19b3745f9cd",
+      "extracted_from": "2601.06295.pdf"
+    },
+    {
+      "name": "2601.16646.html",
+      "bytes": 41111,
+      "sha256": "82e4fb6926bbd5cc1e01c218aa3794361fe5e735cb36a27603d68fa3b8269371",
+      "url": "https://arxiv.org/abs/2601.16646v3"
+    },
+    {
+      "name": "2601.16646.pdf",
+      "bytes": 1746262,
+      "sha256": "67dc05737b62d68d3ed4b788dc1c0ce69f614aecb59f5dd8d09d029fc789492b",
+      "url": "https://arxiv.org/pdf/2601.16646v3"
+    },
+    {
+      "name": "2601.16646.txt",
+      "bytes": 110542,
+      "sha256": "fc13866d3c89de567b4878f321ece6201c47fde927b58a96f2cefb4be65e8b9d",
+      "extracted_from": "2601.16646.pdf"
+    },
+    {
+      "name": "2602.16580.html",
+      "bytes": 41728,
+      "sha256": "133bade542452c5a5c31a3e3e0efd5a1e36662f443843ced6bb6206cd2a9a277",
+      "url": "https://arxiv.org/abs/2602.16580v2"
+    },
+    {
+      "name": "2602.16580.pdf",
+      "bytes": 3003114,
+      "sha256": "1f58179f2f354e9de96d5943331d8861dd8bef615a083839c21e7214345728b6",
+      "url": "https://arxiv.org/pdf/2602.16580v2"
+    },
+    {
+      "name": "2602.16580.txt",
+      "bytes": 109507,
+      "sha256": "b8f648b65f64186859fc29568d18a652aa49d577bf3a2d340c95e21ab6113df4",
+      "extracted_from": "2602.16580.pdf"
+    },
+    {
+      "name": "2602.16580v1.pdf",
+      "bytes": 3095098,
+      "sha256": "5ff8ac6c573009cf398ed57ba79a553c39de0d6fd0d7bc75e41aee4bbfc75d01",
+      "url": "https://arxiv.org/pdf/2602.16580v1"
+    },
+    {
+      "name": "2602.16580v1.txt",
+      "bytes": 89306,
+      "sha256": "0052e2bd1e6d20fd9b5d02cb3c8285ec802358415679617a4e8ecb85cb34623d",
+      "extracted_from": "2602.16580v1.pdf"
+    },
+    {
+      "name": "2610.40891.pdf",
+      "bytes": 474569,
+      "sha256": "262b1805f13ae0c8862fa66172551204642d03c72e98231d39b70f6f1cb6d302",
+      "url": "https://arxiv.org/pdf/2610.40891v1"
+    },
+    {
+      "name": "2610.40891.txt",
+      "bytes": 70279,
+      "sha256": "36598c150789d0d25fc87c145a5b99f88af492d6ac3b109ad0c17d1410abb3bc",
+      "extracted_from": "2610.40891.pdf"
+    },
+    {
+      "name": "alphaxiv-FGNP.html",
+      "bytes": 171566,
+      "sha256": "033b29b8f6fea16dae9a6f88844a3ea9db56c8fc3b7e8208396e5adfe824d0f2",
+      "url": "https://www.alphaxiv.org/abs/2602.16580"
+    },
+    {
+      "name": "alphaxiv-FS.html",
+      "bytes": 135931,
+      "sha256": "cf617fee911a4ba33acc30750f6965be697622ea5b952dae38b5db25b03b68e7",
+      "url": "https://www.alphaxiv.org/abs/2601.16646"
+    },
+    {
+      "name": "antonyan94.json",
+      "bytes": 12022,
+      "sha256": "b26cfac7a3f21ad89ea305ee0e228ebddaa4e2133b9f2cd06079f5f3e5bb02b0",
+      "url": "https://raw.githubusercontent.com/CXY-one/four-electron-ccd-conjectures/afe2bb49b2dfd76c89974e31975b42e84b5d4e5d/n12/nilpotent/nilpotent_normal_forms.json"
+    },
+    {
+      "name": "api-bss-conjecture-14.json",
+      "bytes": 5715,
+      "sha256": "91d735a5cb417caf375e0e1862ebacb164ec27237b22bd6234257d69469d2d4c"
+    },
+    {
+      "name": "api-four-electron-ccd-conjectures.json",
+      "bytes": 6277,
+      "sha256": "54dd4eb5c2cf89a2eb7bc822cddea6c729828381a8f5e1bbe4a40059983a22cf"
+    },
+    {
+      "name": "api-spin-adapted-cc-geometry.json",
+      "bytes": 6074,
+      "sha256": "8b6e3531cedb51589622ef509312a1de40916bf60f0ee9e7ee36f2da7d34c2ae"
+    },
+    {
+      "name": "arxg.html",
+      "bytes": 23013,
+      "sha256": "20d770b5b43f49832ec3e91580b80b82d75cfc4e395177a4b34b9dd978099b1d"
+    },
+    {
+      "name": "arxiv-0.html",
+      "bytes": 22462,
+      "sha256": "1bc580fd76a9a691eeeff349a8f5ca2f93caaa84735cac8f9a148718ffc0f3a6",
+      "url": "https://arxiv.org/search/?query=%22CC%20degree%22&searchtype=all&source=header"
+    },
+    {
+      "name": "arxiv-1.html",
+      "bytes": 31983,
+      "sha256": "a8e45df73143b46129e34542b0e200e078add84d4d099dc441b1728771265255",
+      "url": "https://arxiv.org/search/?query=%22truncation%20variety%22&searchtype=all&source=header"
+    },
+    {
+      "name": "arxiv-2.html",
+      "bytes": 30559,
+      "sha256": "088b90afc6732507c540b427f81123b1f80601efe1ccf29db4f4cc48c64331dd",
+      "url": "https://arxiv.org/search/?query=%22spin-adapted%20coupled%20cluster%22&searchtype=all&source=header"
+    },
+    {
+      "name": "arxiv-3.html",
+      "bytes": 30998,
+      "sha256": "f164a9ad8c1fada096c3257b36b4b69e7b286de5455d6c29cbce3c255cef5c8b",
+      "url": "https://arxiv.org/search/?query=%22coupled%20cluster%22%20AND%20%22Grassmannian%22&searchtype=all&source=header"
+    },
+    {
+      "name": "arxiv-4.html",
+      "bytes": 43274,
+      "sha256": "e4818663c73f015f89f7de7ef08452ff8b0e5692b18b3ef77e90357e4c753b87",
+      "url": "https://arxiv.org/search/?query=%22coupled%20cluster%22%20AND%20%22algebraic%20geometry%22&searchtype=all&source=header"
+    },
+    {
+      "name": "arxiv-5.html",
+      "bytes": 29261,
+      "sha256": "2b13da55af4870474bd52f7a2863582034412c6a1f8e3c2673686bea6baba89e",
+      "url": "https://arxiv.org/search/?query=%22four%20electrons%22%20AND%20%22variety%22&searchtype=all&source=header"
+    },
+    {
+      "name": "arxivlabs-FGNP.html",
+      "bytes": 805054,
+      "sha256": "dc70272d12122a87a94f8b1f64532d0a8531038b502aaf4f8a4fe3af3b61c5ab",
+      "url": "https://arxiv.org/html/2602.16580v2"
+    },
+    {
+      "name": "arxivlabs-FS.html",
+      "bytes": 728514,
+      "sha256": "6e537993fe37ce96b4a91be0d710a43b3e932978c857b29651c0b3a0b37e6d34",
+      "url": "https://arxiv.org/html/2601.16646v3"
+    },
+    {
+      "name": "arxivsearchid-FGNP.html",
+      "bytes": 41728,
+      "sha256": "133bade542452c5a5c31a3e3e0efd5a1e36662f443843ced6bb6206cd2a9a277",
+      "url": "https://arxiv.org/search/?query=2602.16580&searchtype=all&source=header"
+    },
+    {
+      "name": "arxivsearchid-FS.html",
+      "bytes": 41111,
+      "sha256": "82e4fb6926bbd5cc1e01c218aa3794361fe5e735cb36a27603d68fa3b8269371",
+      "url": "https://arxiv.org/search/?query=2601.16646&searchtype=all&source=header"
+    },
+    {
+      "name": "arxt.html",
+      "bytes": 32057,
+      "sha256": "3636c68d17fc4b674f3ce21dcfd00845431b0cf9434ac07843517eeab192f192"
+    },
+    {
+      "name": "bss-conjecture-14-commit.json",
+      "bytes": 9744,
+      "sha256": "fd461297e46e17874ceb5210b7fa7ba98f4c385c0f40ca6fa51cdbfa7d0e66ed",
+      "url": "https://api.github.com/repos/CXY-one/bss-conjecture-14/commits/main"
+    },
+    {
+      "name": "bss-conjecture-14.html",
+      "bytes": 372423,
+      "sha256": "d2cc98ab64e7a67d6e773b8ed6d97ad35a2ee0ac7e712c3a1e812ee5593c83fa"
+    },
+    {
+      "name": "bss-source-verify39.m2",
+      "bytes": 980,
+      "sha256": "48bc9b92336c8f17d147b781b85555a527ba4fbed6c65bbc907c61c44637737a",
+      "url": "https://mathrepo.mis.mpg.de/_downloads/e4eafd5c5f7a31e7740ac41443120bbb/verify39.m2"
+    },
+    {
+      "name": "bss-source-verifyTheorem14functions.m2",
+      "bytes": 3074,
+      "sha256": "ca849b8e30fefed599678d1d7b2041d38f2bc9ab201ed8892ca696e97caa336f",
+      "url": "https://mathrepo.mis.mpg.de/_downloads/b29eb4dce6643d73dcdfebef817e53e6/verifyTheorem14functions.m2"
+    },
+    {
+      "name": "BV.pdf",
+      "bytes": 1265993,
+      "sha256": "cd2934d1799e64067ebce0e230dd5b08579db3a390ad7b293bf011541831cd33",
+      "url": "https://www.home.uni-osnabrueck.de/wbruns/brunsw/detrings.pdf"
+    },
+    {
+      "name": "BV.txt",
+      "bytes": 593177,
+      "sha256": "690e0a02406f7fd0de7846012727ba2b60db3f43f3b862a4c288ccbb7810fbf9",
+      "extracted_from": "BV.pdf"
+    },
+    {
+      "name": "CCEquations.zip",
+      "bytes": 4082,
+      "sha256": "b9d2eb6010d3f79008dad8958dad46e800e47d1cda4cca792b3026798659eaf2",
+      "url": "https://mathrepo.mis.mpg.de/_downloads/42a8041c212cf1a8d164d4b2f56f16a2/CCEquations.zip"
+    },
+    {
+      "name": "checked-2308.05258v2.html",
+      "bytes": 38866,
+      "sha256": "0f52ae740690fd4d0ce8d896fa339a8c98c92d5d06eefdc95066bf42b68bebb1",
+      "url": "https://arxiv.org/abs/2308.05258v2"
+    },
+    {
+      "name": "checked-2310.15474v2.html",
+      "bytes": 39173,
+      "sha256": "c25253a8992f6f59e0295334c1d80a8520c5d7ffc348d7f3f5b8f7f84709b13d",
+      "url": "https://arxiv.org/abs/2310.15474v2"
+    },
+    {
+      "name": "checked-2601.06295v2.html",
+      "bytes": 39229,
+      "sha256": "c32b64008d9e101dcf143ca1268cf208369cb6a6bc801cb2a0989d8ed2f3c140",
+      "url": "https://arxiv.org/abs/2601.06295v2"
+    },
+    {
+      "name": "checked-2601.16646v3.html",
+      "bytes": 41123,
+      "sha256": "b9a9fdb172f2d061229c8b531f02ebb52481837cfb2db5c17d6128e810594a1d",
+      "url": "https://arxiv.org/abs/2601.16646v3"
+    },
+    {
+      "name": "checked-2602.16580v2.html",
+      "bytes": 41740,
+      "sha256": "fb70eaa5fafe6dd5f0f3b5a09f90322b87ac24bd3cf8e2cf8ee71e0264f82af1",
+      "url": "https://arxiv.org/abs/2602.16580v2"
+    },
+    {
+      "name": "checked-2610.40891v1.html",
+      "bytes": 39707,
+      "sha256": "e9010b71cf94b87606d6fac36107b3ebcad81c0ecd5a53daf54ec6881ceb3f67",
+      "url": "https://arxiv.org/abs/2610.40891v1"
+    },
+    {
+      "name": "citations-FGNP.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "url": "https://opencitations.net/index/api/v2/citations/doi:10.48550/arxiv.2602.16580"
+    },
+    {
+      "name": "citations-FS.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "url": "https://opencitations.net/index/api/v2/citations/doi:10.48550/arxiv.2601.16646"
+    },
+    {
+      "name": "complexes.pdf",
+      "bytes": 334447,
+      "sha256": "81ec2dee0353dbcdaf6209b0a1f6c90decaf34d9f7c0a8be305e3ddcb770dad1",
+      "url": "https://sites.lsa.umich.edu/hochster/wp-content/uploads/sites/1337/2024/10/hjps_2023_06_07.pdf"
+    },
+    {
+      "name": "complexes.txt",
+      "bytes": 115090,
+      "sha256": "e195cbef12b2ccadd0a6e2049b0e20360a3ce650fe1cf64c5f2cc88074c68f66",
+      "extracted_from": "complexes.pdf"
+    },
+    {
+      "name": "cross-25M1762956.json",
+      "bytes": 7403,
+      "sha256": "513e288ce35d397b012d8b7dda5590edfb8dd067f5cf4e564b779a47895e2134",
+      "url": "https://api.crossref.org/works/10.1137/25M1762956"
+    },
+    {
+      "name": "cross-acs.jctc.4c00644.json",
+      "bytes": 13396,
+      "sha256": "2b6c14d3585bd2b40eb73a7fd88e747c4402c482f9aa84a83adcf2599d1da75d",
+      "url": "https://api.crossref.org/works/10.1021/acs.jctc.4c00644"
+    },
+    {
+      "name": "cross-j.jsc.2024.102396.json",
+      "bytes": 8102,
+      "sha256": "3692866a4f433c2e45198879e1594efbf8e9a5d82c55abca2b11307371eef870",
+      "url": "https://api.crossref.org/works/10.1016/j.jsc.2024.102396"
+    },
+    {
+      "name": "cross-s10208-024-09657-8.json",
+      "bytes": 14131,
+      "sha256": "fd1b80f28cc58a3cc94f94779cea4322e05a498539062becce9cfe2262556ae9",
+      "url": "https://api.crossref.org/works/10.1007/s10208-024-09657-8"
+    },
+    {
+      "name": "EandG.pdf",
+      "bytes": 112489,
+      "sha256": "fd92d375b8bad20450151c236df8f788d6b6e11516880624363c35b284e81e4a",
+      "url": "https://people.math.osu.edu/anderson.2804/eilenberg/lecture7.pdf"
+    },
+    {
+      "name": "EandG.txt",
+      "bytes": 13399,
+      "sha256": "53ce92a14c27bfa0069916ba43a99ca0d4748365339ba67c09798e72c6a0fe60",
+      "extracted_from": "EandG.pdf"
+    },
+    {
+      "name": "EG.pdf",
+      "bytes": 216246,
+      "sha256": "ca72ffd7a41b79ca07ec7cd819fbd4c1e55bb55a1fb4b43ae38f41b7a33d9155",
+      "url": "https://arxiv.org/pdf/alg-geom/9508001"
+    },
+    {
+      "name": "EG.txt",
+      "bytes": 41570,
+      "sha256": "c911ba6ca85dec196453a48c6684bc239dbcb628e0b859a6fcd204698d062373",
+      "extracted_from": "EG.pdf"
+    },
+    {
+      "name": "extra_queries.json",
+      "bytes": 1903,
+      "sha256": "df326b6d8d7bfa0ce52560256b313320c772449cda2b9569c66167b8e30f40cb"
+    },
+    {
+      "name": "extra_sources.json",
+      "bytes": 2171,
+      "sha256": "63ab856eb96be878bf9524bf25ff12d1232656c2603751a06c36b995586309b3"
+    },
+    {
+      "name": "fg-source-CC_degree.m2",
+      "bytes": 348,
+      "sha256": "7f94f75bb92448b4722d8e943f2a2690830be64be405941d8fbd84e9f821a379",
+      "url": "https://zenodo.org/records/17912500/files/CC%20degree.m2"
+    },
+    {
+      "name": "fg-source-Numerical_theorem_for_n=12.jl",
+      "bytes": 1318,
+      "sha256": "6ae72942284e47a3aad742b8402fecfc7efaaaac5fb90088825233e731b8502d",
+      "url": "https://zenodo.org/records/17912500/files/Numerical%20theorem%20for%20n=12.jl"
+    },
+    {
+      "name": "fg-source-Numerical_theorem_for_n=13.jl",
+      "bytes": 1305,
+      "sha256": "8d8e4f5af33ec98b8f05ec108a866aabadcaa071e141ea9ff3a18851a9a8ecb8",
+      "url": "https://zenodo.org/records/17912500/files/Numerical%20theorem%20for%20n=13.jl"
+    },
+    {
+      "name": "fg-source-Verify_saturation_of_Q_Js.m2",
+      "bytes": 842,
+      "sha256": "39dd22065b1dd4fce047af3befa14a9c5f51b2b33749fcfb7373ffe349c76061",
+      "url": "https://zenodo.org/records/17912500/files/Verify%20saturation%20of%20Q_Js.m2"
+    },
+    {
+      "name": "fgzen.html",
+      "bytes": 92261,
+      "sha256": "cb44b1406088db8436148cffdfaa63a83c8bca0c09fd0e81ddaad343951b5b75",
+      "url": "https://zenodo.org/records/17912500"
+    },
+    {
+      "name": "four-electron-ccd-conjectures-commit.json",
+      "bytes": 216125,
+      "sha256": "c160d9bbb3c7e38b674d9b91cf4d8b3aa6b57de9416754b3e01ce266e6a0b80d",
+      "url": "https://api.github.com/repos/CXY-one/four-electron-ccd-conjectures/commits/main"
+    },
+    {
+      "name": "four-electron-ccd-conjectures.html",
+      "bytes": 349512,
+      "sha256": "743dd1a95ed2233d83ed362a9ae6365e2951b35931e3d0abcf935184ad7d7184"
+    },
+    {
+      "name": "gh-bss-conjecture-14.md",
+      "bytes": 17141,
+      "sha256": "da40701266f94c954b4058b1b1cef12fa263205cca8ff3b1fed04d72a3e474f5",
+      "url": "https://raw.githubusercontent.com/CXY-one/bss-conjecture-14/main/README.md"
+    },
+    {
+      "name": "gh-four-electron-ccd-conjectures.md",
+      "bytes": 16830,
+      "sha256": "e44eb3c29f45c0350644a1080457eda87fa37d17cd00d986e322b629f741d603",
+      "url": "https://raw.githubusercontent.com/CXY-one/four-electron-ccd-conjectures/main/README.md"
+    },
+    {
+      "name": "gh-spin-adapted-cc-geometry.md",
+      "bytes": 25623,
+      "sha256": "4e905fd436f6c51507372b9ac1098ae5d84b112a50b4e61f40a6a308086062aa",
+      "url": "https://raw.githubusercontent.com/CXY-one/spin-adapted-cc-geometry/main/README.md"
+    },
+    {
+      "name": "ghq-0.json",
+      "bytes": 11026,
+      "sha256": "7742a33770a1cdf00430dd645563c9a6a285d3a17616e2e34020afec9c04960c",
+      "url": "https://api.github.com/search/repositories?q=%22CCSD%22%20%22degree%22%20in%3Areadme%20%22monodromy%22"
+    },
+    {
+      "name": "ghq-1.json",
+      "bytes": 12303,
+      "sha256": "8c073c5bd1c126893eabe053d69cbe7bb365f017fa9bfd1c8c405240f71e5f43",
+      "url": "https://api.github.com/search/repositories?q=%22truncation%20variety%22%20in%3Areadme%20%22CCD%22"
+    },
+    {
+      "name": "ghq-2.json",
+      "bytes": 49374,
+      "sha256": "c309b584080e19bcda1f8509c65139bd387d6ddb93d7d1748281d05b9724cd90",
+      "url": "https://api.github.com/search/repositories?q=%22coupled%20cluster%22%20%22Grassmannian%22%20in%3Areadme"
+    },
+    {
+      "name": "ghq-3.json",
+      "bytes": 5718,
+      "sha256": "72f8be9e57b37a6fdef9c9ee1cb7bd58349a22f52f62da1db15c514a5d360f5f",
+      "url": "https://api.github.com/search/repositories?q=%22coupled%20cluster%20degree%22%20in%3Areadme"
+    },
+    {
+      "name": "ghq-4.json",
+      "bytes": 11594,
+      "sha256": "7409c1fec567327571389f9f9c5068164759d5ebf0e944df26aa57f6f5dfdd75",
+      "url": "https://api.github.com/search/repositories?q=%222602.16580%22%20in%3Areadme"
+    },
+    {
+      "name": "ghq-5.json",
+      "bytes": 6077,
+      "sha256": "9be0604fc392d02f8c1ca437a4b423aa56d4a291e377e019393af581aff25258",
+      "url": "https://api.github.com/search/repositories?q=%222601.16646%22%20in%3Areadme"
+    },
+    {
+      "name": "git-search-FGNP.json",
+      "bytes": 175194,
+      "sha256": "eef6ea481cf0a6c253ccbe1f197cee8bcc54a64431372812e3bd82b503a4ca9f",
+      "url": "https://api.github.com/search/repositories?q=2602.16580+in:readme&per_page=100"
+    },
+    {
+      "name": "git-search-FS.json",
+      "bytes": 186269,
+      "sha256": "3d1c6580e8a921acaa84ad0135c2325b1c215ccea9f8fb4a1e0a7224de285233",
+      "url": "https://api.github.com/search/repositories?q=2601.16646+in:readme&per_page=100"
+    },
+    {
+      "name": "insp-FGNP.json",
+      "bytes": 790,
+      "sha256": "35c13e1481323ec5c4abdc9a5bbd4826df83ceb378166bec8186b8bd8b8b641e",
+      "url": "https://inspirehep.net/api/literature?q=refersto:recid:3121435"
+    },
+    {
+      "name": "insp-FS.json",
+      "bytes": 41912,
+      "sha256": "7b8c28656174d7dd0632991c55b11f44a25eb8c767ab58e50a6f2398b1050ae2",
+      "url": "https://inspirehep.net/api/literature?q=refersto:recid:3110859"
+    },
+    {
+      "name": "KL.pdf",
+      "bytes": 3302538,
+      "sha256": "2ccfef35da5f58a5b1bf4af3e018b2c33a9424cc7b3024e249480ad9c0b6650e",
+      "url": "https://people.math.osu.edu/anderson.2804/ecag/bookECAG.2021.8.31.pdf"
+    },
+    {
+      "name": "KL.txt",
+      "bytes": 790648,
+      "sha256": "a41f3cae732a8fb82c1c21d7a375eedbce0c01bb24f44c6e6cc22d752317eb4f",
+      "extracted_from": "KL.pdf"
+    },
+    {
+      "name": "math-0007036.pdf",
+      "bytes": 303195,
+      "sha256": "ef48dff6dd58cac9d8fa4d967dc958947bbcb7d2b51eaf66bf0451d505d1c964",
+      "url": "https://arxiv.org/pdf/math/0007036"
+    },
+    {
+      "name": "math-0007036.txt",
+      "bytes": 64212,
+      "sha256": "a29fd760f2b443f38aec4e7e0d458a6b7f447c48e28e43f5afba2243e9cb8414",
+      "extracted_from": "math-0007036.pdf"
+    },
+    {
+      "name": "mathrepo.html",
+      "bytes": 38278,
+      "sha256": "939aee52dd3e6ae7652a9cb9035bfab63869031e256be0c364000c77511d05ee",
+      "url": "https://mathrepo.mis.mpg.de/AZ.html"
+    },
+    {
+      "name": "mathrepoBSS.html",
+      "bytes": 30328,
+      "sha256": "dc00bb61c1e45694cd5200bcd191a151c19941723e3d45a9203fc4718b095bc0",
+      "url": "https://mathrepo.mis.mpg.de/CCdegreeGrassmannian/"
+    },
+    {
+      "name": "mathrepoIndex.txt",
+      "bytes": 862844,
+      "sha256": "e494feb811a79ea9f8ebeb78e2180af2369f0bea85b6fdcaed60985e525e0890",
+      "url": "https://mathrepo.mis.mpg.de/searchindex.js"
+    },
+    {
+      "name": "mathrepoSagbi.html",
+      "bytes": 33059,
+      "sha256": "985dde073d1358979283eadcd4c05498a1aba48ca89cc8ec1be6cd1a61bfa1f1",
+      "url": "https://mathrepo.mis.mpg.de/SagbiHomotopy/"
+    },
+    {
+      "name": "nonlinearmis.html",
+      "bytes": 5758786,
+      "sha256": "2ada28b6e97efbcfc0a61e173a380191b589d7f1b686d6e04921b3bf4357850b",
+      "url": "https://www.mis.mpg.de/nonlinear-algebra/publications-1"
+    },
+    {
+      "name": "oa-summary-FGNP.html",
+      "bytes": 87970,
+      "sha256": "e6107a1ee9b4d9e183af6cfd85f068aa619c38dfc857f28123dc952f53c3add3",
+      "url": "https://openalex.org/W7130574024"
+    },
+    {
+      "name": "oa-summary-FS.html",
+      "bytes": 5880,
+      "sha256": "f1a31c14428011b1238531e3953368de8cd6d493b8d2feae6a4713b7b73bf38c",
+      "url": "https://openalex.org/W7125738820"
+    },
+    {
+      "name": "oa-web-FGNP.html",
+      "bytes": 5880,
+      "sha256": "f1a31c14428011b1238531e3953368de8cd6d493b8d2feae6a4713b7b73bf38c",
+      "url": "https://openalex.org/works/W7130574024"
+    },
+    {
+      "name": "oa-web-FS.html",
+      "bytes": 5880,
+      "sha256": "f1a31c14428011b1238531e3953368de8cd6d493b8d2feae6a4713b7b73bf38c",
+      "url": "https://openalex.org/works/W7125738820"
+    },
+    {
+      "name": "oaCCD.json",
+      "bytes": 19240,
+      "sha256": "b7afce0e0e7a2ee28a800a2f013b25a83435bf19db89f4d116f4b37cb6293b91"
+    },
+    {
+      "name": "oaRCCD.json",
+      "bytes": 17048,
+      "sha256": "ef0e66f15064a7cdaf43df56989ec8b1f8eb4720659f31c56ab18eb1fcfe0fda"
+    },
+    {
+      "name": "open-2308.05258.json",
+      "bytes": 17984,
+      "sha256": "d78115b227aa0bdff41535bb65962090d73fa18937bc67e6cb00cff54509d8f7"
+    },
+    {
+      "name": "open-2310.15474.json",
+      "bytes": 15135,
+      "sha256": "8acd4e3fd3d56edb853b1528ffc7303865c8935a0e804534d590db3565d2f03f"
+    },
+    {
+      "name": "open-2601.16646.json",
+      "bytes": 17048,
+      "sha256": "4d033fbed58102fda60c2a6ddbadb45ffa0f4698fbc3d508588bc291ecec3ce5"
+    },
+    {
+      "name": "open-2602.16580.json",
+      "bytes": 19240,
+      "sha256": "32b77f706919282ea47dcc4dacee2b1e0f7db2baad68339094f1933a264ce6f0"
+    },
+    {
+      "name": "reposCXY.json",
+      "bytes": 65677,
+      "sha256": "465ee6f91ffa0fd4f35a372c16e5911dc832cbdc5111c5ebeece7cce7cc5a7a1"
+    },
+    {
+      "name": "RZ.pdf",
+      "bytes": 108446,
+      "sha256": "0029b5fce5f90000e1e89666e4c65ce7f71a0fe4a8cc5c079f95f9ab19245e9c",
+      "url": "https://arxiv.org/pdf/math/9901057"
+    },
+    {
+      "name": "RZ.txt",
+      "bytes": 11867,
+      "sha256": "255ef416ce1b1085ec11a3b59b08b6c7023df4c46114420439e0d9d07c63ecd5",
+      "extracted_from": "RZ.pdf"
+    },
+    {
+      "name": "search_citations.json",
+      "bytes": 3814,
+      "sha256": "53ffdacb5e37836658cda63276e3afb427e0413ac0b30657036f2969ee1857bf"
+    },
+    {
+      "name": "searchCC.json",
+      "bytes": 55,
+      "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f"
+    },
+    {
+      "name": "searchCCD.json",
+      "bytes": 23163,
+      "sha256": "4b03737940547c9fb868cf984ac33d5d94fdcbc3882cce36bcbf9c8763c1ce0d"
+    },
+    {
+      "name": "searchCCG.json",
+      "bytes": 55,
+      "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f"
+    },
+    {
+      "name": "SFa.html",
+      "bytes": 21353,
+      "sha256": "2f16f9f02edf94623d53a34a14b00bf2e2bcee623f5ae0fcc13bef4d04c37fb9"
+    },
+    {
+      "name": "SFaXML.xml",
+      "bytes": 215274,
+      "sha256": "165701b463980730f52d3e35088db35212ba1b6d6b1ff35792a3c0e811c800e8",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11465470/fullTextXML"
+    },
+    {
+      "name": "spin-adapted-cc-geometry-commit.json",
+      "bytes": 101642,
+      "sha256": "89c0186282640735bd659bd76e6250b1f7b9f290be22dd266972a8f70ad19766",
+      "url": "https://api.github.com/repos/CXY-one/spin-adapted-cc-geometry/commits/main"
+    },
+    {
+      "name": "spin-adapted-cc-geometry.html",
+      "bytes": 427954,
+      "sha256": "cab87fbd256d0eba8dec340040dca174531e6d2ad81e95a06cd9839939a1434c"
+    },
+    {
+      "name": "tangle-contents.json",
+      "bytes": 1010,
+      "sha256": "95ad2d6727398a0e315c5c8e048a2f4a4020832e9ac331ba3f27084a55ae4445",
+      "url": "https://api.github.com/repos/tangle-solve/problem-e4fbe0ca-4a78-475d-8519-17279467b208/contents"
+    },
+    {
+      "name": "tangle-prs.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "url": "https://api.github.com/repos/tangle-solve/problem-e4fbe0ca-4a78-475d-8519-17279467b208/pulls?state=all"
+    },
+    {
+      "name": "tangle.md",
+      "bytes": 2341,
+      "sha256": "08a1eb75235db60b45cd72c82aba8fd299d1d66f0c636377369431855ddc85a4",
+      "url": "https://raw.githubusercontent.com/tangle-solve/problem-e4fbe0ca-4a78-475d-8519-17279467b208/main/README.md"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "n": 4,
+    "virtual": 0,
+    "dimension": 0,
+    "codimension": 0,
+    "exact_cubics": 0,
+    "degree34_lower": 0
+  },
+  {
+    "n": 5,
+    "virtual": 1,
+    "dimension": 4,
+    "codimension": 0,
+    "exact_cubics": 0,
+    "degree34_lower": 0
+  },
+  {
+    "n": 6,
+    "virtual": 2,
+    "dimension": 14,
+    "codimension": 0,
+    "exact_cubics": 0,
+    "degree34_lower": 0
+  },
+  {
+    "n": 7,
+    "virtual": 3,
+    "dimension": 30,
+    "codimension": 4,
+    "exact_cubics": 7,
+    "degree34_lower": 0
+  },
+  {
+    "n": 8,
+    "virtual": 4,
+    "dimension": 52,
+    "codimension": 17,
+    "exact_cubics": 63,
+    "degree34_lower": 1
+  },
+  {
+    "n": 9,
+    "virtual": 5,
+    "dimension": 80,
+    "codimension": 45,
+    "exact_cubics": 319,
+    "degree34_lower": 5985
+  },
+  {
+    "n": 10,
+    "virtual": 6,
+    "dimension": 114,
+    "codimension": 95,
+    "exact_cubics": 1195,
+    "degree34_lower": 8756055
+  },
+  {
+    "n": 11,
+    "virtual": 7,
+    "dimension": 154,
+    "codimension": 175,
+    "exact_cubics": 3685,
+    "degree34_lower": 5168991135
+  },
+  {
+    "n": 12,
+    "virtual": 8,
+    "dimension": 200,
+    "codimension": 294,
+    "exact_cubics": 9889,
+    "degree34_lower": 1569305708586
+  },
+  {
+    "n": 13,
+    "virtual": 9,
+    "dimension": 252,
+    "codimension": 462,
+    "exact_cubics": 23881,
+    "degree34_lower": 283595960194470
+  },
+  {
+    "n": 14,
+    "virtual": 10,
+    "dimension": 310,
+    "codimension": 690,
+    "exact_cubics": 53053,
+    "degree34_lower": 33648885753232750
+  },
+  {
+    "n": 15,
+    "virtual": 11,
+    "dimension": 374,
+    "codimension": 990,
+    "exact_cubics": 110110,
+    "degree34_lower": 2812085452234451250
+  },
+  {
+    "n": 16,
+    "virtual": 12,
+    "dimension": 444,
+    "codimension": 1375,
+    "exact_cubics": 215930,
+    "degree34_lower": 174477120104546634375
+  },
+  {
+    "n": 17,
+    "virtual": 13,
+    "dimension": 520,
+    "codimension": 1859,
+    "exact_cubics": 403546,
+    "degree34_lower": 8371729453743610329375
+  },
+  {
+    "n": 18,
+    "virtual": 14,
+    "dimension": 602,
+    "codimension": 2457,
+    "exact_cubics": 723554,
+    "degree34_lower": 320877266685096001505625
+  },
+  {
+    "n": 19,
+    "virtual": 15,
+    "dimension": 690,
+    "codimension": 3185,
+    "exact_cubics": 1251302,
+    "degree34_lower": 10086316879367178508865625
+  }
+]

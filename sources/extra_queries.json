@@ -1,0 +1,20 @@
+{
+  "cites-FGNP": "https://api.openalex.org/works?filter=cites:W7130574024",
+  "cites-FS": "https://api.openalex.org/works?filter=cites:W7125738820",
+  "insp-FS": "https://inspirehep.net/api/literature?q=refersto:recid:3110859",
+  "insp-FGNP": "https://inspirehep.net/api/literature?q=refersto:recid:3121435",
+  "sem-FS": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2601.16646/citations?fields=title,year,externalIds",
+  "sem-FGNP": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2602.16580/citations?fields=title,year,externalIds",
+  "arxiv-0": "https://arxiv.org/search/?query=%22CC%20degree%22&searchtype=all&source=header",
+  "arxiv-1": "https://arxiv.org/search/?query=%22truncation%20variety%22&searchtype=all&source=header",
+  "arxiv-2": "https://arxiv.org/search/?query=%22spin-adapted%20coupled%20cluster%22&searchtype=all&source=header",
+  "arxiv-3": "https://arxiv.org/search/?query=%22coupled%20cluster%22%20AND%20%22Grassmannian%22&searchtype=all&source=header",
+  "arxiv-4": "https://arxiv.org/search/?query=%22coupled%20cluster%22%20AND%20%22algebraic%20geometry%22&searchtype=all&source=header",
+  "arxiv-5": "https://arxiv.org/search/?query=%22four%20electrons%22%20AND%20%22variety%22&searchtype=all&source=header",
+  "ghq-0": "https://api.github.com/search/repositories?q=%22CCSD%22%20%22degree%22%20in%3Areadme%20%22monodromy%22",
+  "ghq-1": "https://api.github.com/search/repositories?q=%22truncation%20variety%22%20in%3Areadme%20%22CCD%22",
+  "ghq-2": "https://api.github.com/search/repositories?q=%22coupled%20cluster%22%20%22Grassmannian%22%20in%3Areadme",
+  "ghq-3": "https://api.github.com/search/repositories?q=%22coupled%20cluster%20degree%22%20in%3Areadme",
+  "ghq-4": "https://api.github.com/search/repositories?q=%222602.16580%22%20in%3Areadme",
+  "ghq-5": "https://api.github.com/search/repositories?q=%222601.16646%22%20in%3Areadme"
+}

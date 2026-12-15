@@ -1,0 +1,35 @@
+{
+  "ccsd_48": {
+    "degree": 442066,
+    "dense": 16966113,
+    "levels_124": 8897162
+  },
+  "saved_squarefree_degrees": {
+    "RCCD_4": 20,
+    "RCCD_5": 998,
+    "RCCSD_4": 620
+  },
+  "RCCS_rows_matched": 50,
+  "additional_Bott_rows": 26,
+  "RCCS_quadrics": 30066,
+  "levels124_minimal_degrees_1_to_4": [
+    0,
+    0,
+    46,
+    120
+  ],
+  "Jordan_counts_1_to_6": [
+    1,
+    3,
+    6,
+    14,
+    27,
+    58
+  ],
+  "strata_checked": 64,
+  "algebra_tables": "ok",
+  "Lean_environment_theorems_from_saved_inventory": 162,
+  "Lean_theorems_from_saved_log": 86,
+  "published_inputs_checked": 4,
+  "status": "PASS"
+}

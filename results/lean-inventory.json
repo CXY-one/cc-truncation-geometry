@@ -1,0 +1,1009 @@
+{
+  "CCGeo.Counting.ccd6_schur": {
+    "module": "CCGeo.Counting",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.ccd6_schur._proof_1": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.ccd6_schur._proof_2": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.ccd6first": {
+    "module": "CCGeo.Counting",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Counting.ccd6first._proof_1": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Counting.ccdIdeal.eq_1": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Counting.ccsd47": {
+    "module": "CCGeo.Counting",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Counting.ccsd47._proof_1": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Counting.count55": {
+    "module": "CCGeo.Counting",
+    "source_range": true,
+    "axioms": [
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.count55._proof_1": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": [
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.degree47": {
+    "module": "CCGeo.Counting",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Counting.degree47._proof_1": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Counting.dualBounds": {
+    "module": "CCGeo.Counting",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Counting.dualBounds._proof_1": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Counting.linearPrefix6": {
+    "module": "CCGeo.Counting",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.linearPrefix6._proof_1": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.linearPrefix6._proof_2": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.linearPrefix6._proof_3": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.noCI6": {
+    "module": "CCGeo.Counting",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.noCI6._proof_1": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.noCI6._proof_2": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.quad_graph": {
+    "module": "CCGeo.Counting",
+    "source_range": true,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.quad_graph._proof_1": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.quad_graph._proof_2": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.quad_graph._proof_3": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.quad_graph._proof_4": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.quad_graph._proof_5": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.rccd7": {
+    "module": "CCGeo.Counting",
+    "source_range": true,
+    "axioms": [
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.rccd7._proof_1": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": [
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.rccdBase": {
+    "module": "CCGeo.Counting",
+    "source_range": true,
+    "axioms": [
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.stableGap": {
+    "module": "CCGeo.Counting",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.stableGap._proof_1": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.stableGap._proof_2": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.stableGap._proof_3": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.stableGap._proof_4": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.sum_twos": {
+    "module": "CCGeo.Counting",
+    "source_range": true,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Counting.sum_twos._proof_1": {
+    "module": "CCGeo.Counting",
+    "source_range": false,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Fixed.Pt.mk.inj": {
+    "module": "CCGeo.Fixed",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.Pt.mk.injEq": {
+    "module": "CCGeo.Fixed",
+    "source_range": false,
+    "axioms": [
+      "propext"
+    ]
+  },
+  "CCGeo.Fixed.Pt.mk.sizeOf_spec": {
+    "module": "CCGeo.Fixed",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.Seg.mk.inj": {
+    "module": "CCGeo.Fixed",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.Seg.mk.injEq": {
+    "module": "CCGeo.Fixed",
+    "source_range": false,
+    "axioms": [
+      "propext"
+    ]
+  },
+  "CCGeo.Fixed.Seg.mk.sizeOf_spec": {
+    "module": "CCGeo.Fixed",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.ccsd48": {
+    "module": "CCGeo.Sums",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.ccsd48._proof_1": {
+    "module": "CCGeo.Sums",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.count": {
+    "module": "CCGeo.Fixed",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.count._proof_1": {
+    "module": "CCGeo.Fixed",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.degree48": {
+    "module": "CCGeo.Sums",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.degree48._proof_1": {
+    "module": "CCGeo.Sums",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.denominators": {
+    "module": "CCGeo.Fixed",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.denominators._proof_1": {
+    "module": "CCGeo.Fixed",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g1": {
+    "module": "CCGeo.Loc1",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g1._proof_1": {
+    "module": "CCGeo.Loc1",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g10": {
+    "module": "CCGeo.Loc2",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g10._proof_1": {
+    "module": "CCGeo.Loc2",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g11": {
+    "module": "CCGeo.Loc3",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g11._proof_1": {
+    "module": "CCGeo.Loc3",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g12": {
+    "module": "CCGeo.Loc0",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g12._proof_1": {
+    "module": "CCGeo.Loc0",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g13": {
+    "module": "CCGeo.Loc1",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g13._proof_1": {
+    "module": "CCGeo.Loc1",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g14": {
+    "module": "CCGeo.Loc2",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g14._proof_1": {
+    "module": "CCGeo.Loc2",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g15": {
+    "module": "CCGeo.Loc3",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g15._proof_1": {
+    "module": "CCGeo.Loc3",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g16": {
+    "module": "CCGeo.Loc0",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g16._proof_1": {
+    "module": "CCGeo.Loc0",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g2": {
+    "module": "CCGeo.Loc2",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g2._proof_1": {
+    "module": "CCGeo.Loc2",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g3": {
+    "module": "CCGeo.Loc3",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g3._proof_1": {
+    "module": "CCGeo.Loc3",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g4": {
+    "module": "CCGeo.Loc0",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g4._proof_1": {
+    "module": "CCGeo.Loc0",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g5": {
+    "module": "CCGeo.Loc1",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g5._proof_1": {
+    "module": "CCGeo.Loc1",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g6": {
+    "module": "CCGeo.Loc2",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g6._proof_1": {
+    "module": "CCGeo.Loc2",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g7": {
+    "module": "CCGeo.Loc3",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g7._proof_1": {
+    "module": "CCGeo.Loc3",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g8": {
+    "module": "CCGeo.Loc0",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g8._proof_1": {
+    "module": "CCGeo.Loc0",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g9": {
+    "module": "CCGeo.Loc1",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.g9._proof_1": {
+    "module": "CCGeo.Loc1",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.other48": {
+    "module": "CCGeo.Sums",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.other48._proof_1": {
+    "module": "CCGeo.Sums",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t0": {
+    "module": "CCGeo.Loc0",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t0._proof_1": {
+    "module": "CCGeo.Loc0",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t1": {
+    "module": "CCGeo.Loc1",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t1._proof_1": {
+    "module": "CCGeo.Loc1",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t10": {
+    "module": "CCGeo.Loc2",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t10._proof_1": {
+    "module": "CCGeo.Loc2",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t11": {
+    "module": "CCGeo.Loc3",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t11._proof_1": {
+    "module": "CCGeo.Loc3",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t12": {
+    "module": "CCGeo.Loc0",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t12._proof_1": {
+    "module": "CCGeo.Loc0",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t13": {
+    "module": "CCGeo.Loc1",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t13._proof_1": {
+    "module": "CCGeo.Loc1",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t14": {
+    "module": "CCGeo.Loc2",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t14._proof_1": {
+    "module": "CCGeo.Loc2",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t15": {
+    "module": "CCGeo.Loc3",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t15._proof_1": {
+    "module": "CCGeo.Loc3",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t16": {
+    "module": "CCGeo.Loc0",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t16._proof_1": {
+    "module": "CCGeo.Loc0",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t2": {
+    "module": "CCGeo.Loc2",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t2._proof_1": {
+    "module": "CCGeo.Loc2",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t3": {
+    "module": "CCGeo.Loc3",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t3._proof_1": {
+    "module": "CCGeo.Loc3",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t4": {
+    "module": "CCGeo.Loc0",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t4._proof_1": {
+    "module": "CCGeo.Loc0",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t5": {
+    "module": "CCGeo.Loc1",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t5._proof_1": {
+    "module": "CCGeo.Loc1",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t6": {
+    "module": "CCGeo.Loc2",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t6._proof_1": {
+    "module": "CCGeo.Loc2",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t7": {
+    "module": "CCGeo.Loc3",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t7._proof_1": {
+    "module": "CCGeo.Loc3",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t8": {
+    "module": "CCGeo.Loc0",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t8._proof_1": {
+    "module": "CCGeo.Loc0",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t9": {
+    "module": "CCGeo.Loc1",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.Fixed.t9._proof_1": {
+    "module": "CCGeo.Loc1",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Spin.A._proof_1": {
+    "module": "CCGeo.Spin",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Spin.A._proof_2": {
+    "module": "CCGeo.Spin",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Spin.B._proof_3": {
+    "module": "CCGeo.Spin",
+    "source_range": false,
+    "axioms": []
+  },
+  "CCGeo.Spin.auxiliary": {
+    "module": "CCGeo.Spin",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Spin.degreeRCCSD": {
+    "module": "CCGeo.Spin",
+    "source_range": true,
+    "axioms": [
+      "propext"
+    ]
+  },
+  "CCGeo.Spin.degreeRCCSD._proof_4": {
+    "module": "CCGeo.Spin",
+    "source_range": false,
+    "axioms": [
+      "propext"
+    ]
+  },
+  "CCGeo.Spin.diagonal": {
+    "module": "CCGeo.Spin",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Spin.discA": {
+    "module": "CCGeo.Spin",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Spin.discB": {
+    "module": "CCGeo.Spin",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Spin.discC": {
+    "module": "CCGeo.Spin",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Spin.mixedAlt": {
+    "module": "CCGeo.Spin",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Spin.partialFraction": {
+    "module": "CCGeo.Spin",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Spin.pencil620": {
+    "module": "CCGeo.Spin",
+    "source_range": true,
+    "axioms": [
+      "propext"
+    ]
+  },
+  "CCGeo.Spin.pencil620._proof_4": {
+    "module": "CCGeo.Spin",
+    "source_range": false,
+    "axioms": [
+      "propext"
+    ]
+  },
+  "CCGeo.Spin.pencil998": {
+    "module": "CCGeo.Spin",
+    "source_range": true,
+    "axioms": [
+      "propext"
+    ]
+  },
+  "CCGeo.Spin.pencil998._proof_4": {
+    "module": "CCGeo.Spin",
+    "source_range": false,
+    "axioms": [
+      "propext"
+    ]
+  },
+  "CCGeo.Spin.pfAlt": {
+    "module": "CCGeo.Spin",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Spin.polarizedQuadratic": {
+    "module": "CCGeo.Spin",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Spin.slice": {
+    "module": "CCGeo.Spin",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Spin.sliceTrace": {
+    "module": "CCGeo.Spin",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.Spin.smallPhysical": {
+    "module": "CCGeo.Spin",
+    "source_range": true,
+    "axioms": [
+      "propext"
+    ]
+  },
+  "CCGeo.Spin.smallPhysical._proof_4": {
+    "module": "CCGeo.Spin",
+    "source_range": false,
+    "axioms": [
+      "propext"
+    ]
+  },
+  "CCGeo.Spin.uniqueSquare": {
+    "module": "CCGeo.Spin",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.ccdChain": {
+    "module": "CCGeo.Identities",
+    "source_range": true,
+    "axioms": [
+      "propext"
+    ]
+  },
+  "CCGeo.ccsdFour": {
+    "module": "CCGeo.Identities",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.ccsdThree": {
+    "module": "CCGeo.Identities",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.crossingBoundary": {
+    "module": "CCGeo.Identities",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.cubicContraction": {
+    "module": "CCGeo.Identities",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.eulerThree": {
+    "module": "CCGeo.Identities",
+    "source_range": true,
+    "axioms": [
+      "propext"
+    ]
+  },
+  "CCGeo.liftedPlucker": {
+    "module": "CCGeo.Identities",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.nestedCross": {
+    "module": "CCGeo.Identities",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.nestedSeparate": {
+    "module": "CCGeo.Identities",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.noCI4SD": {
+    "module": "CCGeo.Identities",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.noCI4SD._proof_1": {
+    "module": "CCGeo.Identities",
+    "source_range": false,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.pf6_expansion": {
+    "module": "CCGeo.Identities",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.pluckerFour": {
+    "module": "CCGeo.Identities",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.rankDrop47": {
+    "module": "CCGeo.Identities",
+    "source_range": true,
+    "axioms": []
+  },
+  "CCGeo.rankOneBoundary": {
+    "module": "CCGeo.Identities",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.rankOneQuad": {
+    "module": "CCGeo.Identities",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.spinMixed": {
+    "module": "CCGeo.Identities",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.spinTwoPlane": {
+    "module": "CCGeo.Identities",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.syzygy47": {
+    "module": "CCGeo.Identities",
+    "source_range": true,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "CCGeo.veroneseSort": {
+    "module": "CCGeo.Identities",
+    "source_range": true,
+    "axioms": [
+      "propext"
+    ]
+  }
+}

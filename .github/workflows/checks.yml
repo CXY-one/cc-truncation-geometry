@@ -1,0 +1,28 @@
+name: Exact checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  certificates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.10"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Recheck saved certificates
+        run: python -B reproduce.py check
+      - name: Recompute the corrected cases and test the audit parser
+        run: python -B -m unittest discover -s tests -v
+      - name: Confirm read-only checks
+        run: git diff --exit-code

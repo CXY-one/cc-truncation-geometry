@@ -1,0 +1,1787 @@
+{
+  "d": 4,
+  "n": 8,
+  "levels": [
+    1,
+    2,
+    4
+  ],
+  "degrees": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "minimal_generators": [
+    0,
+    0,
+    46,
+    120
+  ],
+  "without_free_coordinate": {
+    "coordinates": 69,
+    "quartic_columns": 1028790,
+    "quartic_weights": 37648,
+    "quartic_kernel": 3248,
+    "linear_times_cubic": 3128
+  },
+  "with_free_coordinate": {
+    "coordinates": 70,
+    "quartic_kernel": 3294,
+    "linear_times_cubic": 3174
+  },
+  "quartic_blocks": [
+    {
+      "weight": "00000000",
+      "multiplicity": 1,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "10001000",
+      "multiplicity": 16,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "11001100",
+      "multiplicity": 36,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "11101110",
+      "multiplicity": 16,
+      "columns": 16,
+      "nullity": 1,
+      "old_rank": 1,
+      "new": 0
+    },
+    {
+      "weight": "11111111",
+      "multiplicity": 1,
+      "columns": 130,
+      "nullity": 16,
+      "old_rank": 16,
+      "new": 0
+    },
+    {
+      "weight": "20001100",
+      "multiplicity": 48,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "20002000",
+      "multiplicity": 16,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "21001110",
+      "multiplicity": 96,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "21002100",
+      "multiplicity": 144,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "21101111",
+      "multiplicity": 24,
+      "columns": 52,
+      "nullity": 4,
+      "old_rank": 4,
+      "new": 0
+    },
+    {
+      "weight": "21102110",
+      "multiplicity": 144,
+      "columns": 23,
+      "nullity": 1,
+      "old_rank": 1,
+      "new": 0
+    },
+    {
+      "weight": "21112111",
+      "multiplicity": 16,
+      "columns": 232,
+      "nullity": 20,
+      "old_rank": 20,
+      "new": 0
+    },
+    {
+      "weight": "22001111",
+      "multiplicity": 12,
+      "columns": 21,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "22002110",
+      "multiplicity": 144,
+      "columns": 10,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "22002200",
+      "multiplicity": 36,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "22102111",
+      "multiplicity": 96,
+      "columns": 97,
+      "nullity": 5,
+      "old_rank": 5,
+      "new": 0
+    },
+    {
+      "weight": "22102210",
+      "multiplicity": 144,
+      "columns": 42,
+      "nullity": 1,
+      "old_rank": 1,
+      "new": 0
+    },
+    {
+      "weight": "22112211",
+      "multiplicity": 36,
+      "columns": 454,
+      "nullity": 20,
+      "old_rank": 18,
+      "new": 2
+    },
+    {
+      "weight": "22202211",
+      "multiplicity": 48,
+      "columns": 190,
+      "nullity": 5,
+      "old_rank": 5,
+      "new": 0
+    },
+    {
+      "weight": "22202220",
+      "multiplicity": 16,
+      "columns": 85,
+      "nullity": 1,
+      "old_rank": 1,
+      "new": 0
+    },
+    {
+      "weight": "22212221",
+      "multiplicity": 16,
+      "columns": 904,
+      "nullity": 12,
+      "old_rank": 12,
+      "new": 0
+    },
+    {
+      "weight": "22222222",
+      "multiplicity": 1,
+      "columns": 1783,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "30001110",
+      "multiplicity": 32,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "30002100",
+      "multiplicity": 96,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "30003000",
+      "multiplicity": 16,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "31001111",
+      "multiplicity": 24,
+      "columns": 10,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "31002110",
+      "multiplicity": 288,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "31002200",
+      "multiplicity": 144,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "31003100",
+      "multiplicity": 144,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "31102111",
+      "multiplicity": 96,
+      "columns": 52,
+      "nullity": 1,
+      "old_rank": 1,
+      "new": 0
+    },
+    {
+      "weight": "31102210",
+      "multiplicity": 288,
+      "columns": 23,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "31103110",
+      "multiplicity": 144,
+      "columns": 16,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "31112211",
+      "multiplicity": 48,
+      "columns": 232,
+      "nullity": 4,
+      "old_rank": 3,
+      "new": 1
+    },
+    {
+      "weight": "31112220",
+      "multiplicity": 32,
+      "columns": 97,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "31113111",
+      "multiplicity": 16,
+      "columns": 130,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "32002111",
+      "multiplicity": 96,
+      "columns": 21,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "32002210",
+      "multiplicity": 288,
+      "columns": 10,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "32003110",
+      "multiplicity": 288,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "32003200",
+      "multiplicity": 144,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "32102211",
+      "multiplicity": 288,
+      "columns": 97,
+      "nullity": 1,
+      "old_rank": 1,
+      "new": 0
+    },
+    {
+      "weight": "32102220",
+      "multiplicity": 192,
+      "columns": 42,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "32103111",
+      "multiplicity": 192,
+      "columns": 52,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "32103210",
+      "multiplicity": 576,
+      "columns": 23,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "32112221",
+      "multiplicity": 96,
+      "columns": 451,
+      "nullity": 2,
+      "old_rank": 2,
+      "new": 0
+    },
+    {
+      "weight": "32113211",
+      "multiplicity": 144,
+      "columns": 230,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "32202221",
+      "multiplicity": 96,
+      "columns": 190,
+      "nullity": 1,
+      "old_rank": 1,
+      "new": 0
+    },
+    {
+      "weight": "32203211",
+      "multiplicity": 288,
+      "columns": 97,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "32203220",
+      "multiplicity": 144,
+      "columns": 42,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "32212222",
+      "multiplicity": 24,
+      "columns": 880,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "32213221",
+      "multiplicity": 144,
+      "columns": 441,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "32223222",
+      "multiplicity": 16,
+      "columns": 813,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33002211",
+      "multiplicity": 72,
+      "columns": 21,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33002220",
+      "multiplicity": 48,
+      "columns": 10,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33003111",
+      "multiplicity": 48,
+      "columns": 10,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33003210",
+      "multiplicity": 288,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33003300",
+      "multiplicity": 36,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33102221",
+      "multiplicity": 96,
+      "columns": 97,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33103211",
+      "multiplicity": 288,
+      "columns": 52,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33103220",
+      "multiplicity": 288,
+      "columns": 23,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33103310",
+      "multiplicity": 144,
+      "columns": 16,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33112222",
+      "multiplicity": 12,
+      "columns": 442,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33113221",
+      "multiplicity": 144,
+      "columns": 227,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33113311",
+      "multiplicity": 36,
+      "columns": 128,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33202222",
+      "multiplicity": 24,
+      "columns": 190,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33203221",
+      "multiplicity": 288,
+      "columns": 97,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33203311",
+      "multiplicity": 144,
+      "columns": 52,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33203320",
+      "multiplicity": 144,
+      "columns": 23,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33213222",
+      "multiplicity": 96,
+      "columns": 417,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33213321",
+      "multiplicity": 144,
+      "columns": 217,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33223322",
+      "multiplicity": 36,
+      "columns": 350,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33303222",
+      "multiplicity": 32,
+      "columns": 97,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33303321",
+      "multiplicity": 96,
+      "columns": 52,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33303330",
+      "multiplicity": 16,
+      "columns": 16,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33313322",
+      "multiplicity": 48,
+      "columns": 193,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33313331",
+      "multiplicity": 16,
+      "columns": 115,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33323332",
+      "multiplicity": 16,
+      "columns": 126,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "33333333",
+      "multiplicity": 1,
+      "columns": 24,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "40001111",
+      "multiplicity": 8,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "40002110",
+      "multiplicity": 96,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "40002200",
+      "multiplicity": 48,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "40003100",
+      "multiplicity": 96,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "40004000",
+      "multiplicity": 16,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "41002111",
+      "multiplicity": 96,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "41002210",
+      "multiplicity": 288,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "41003110",
+      "multiplicity": 288,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "41003200",
+      "multiplicity": 288,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "41004100",
+      "multiplicity": 144,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "41102211",
+      "multiplicity": 144,
+      "columns": 23,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "41102220",
+      "multiplicity": 96,
+      "columns": 10,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "41103111",
+      "multiplicity": 96,
+      "columns": 16,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "41103210",
+      "multiplicity": 576,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "41103300",
+      "multiplicity": 144,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "41104110",
+      "multiplicity": 144,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "41112221",
+      "multiplicity": 32,
+      "columns": 96,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "41113211",
+      "multiplicity": 96,
+      "columns": 51,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "41113220",
+      "multiplicity": 96,
+      "columns": 21,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "41113310",
+      "multiplicity": 96,
+      "columns": 10,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "41114111",
+      "multiplicity": 16,
+      "columns": 15,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42002211",
+      "multiplicity": 144,
+      "columns": 10,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42002220",
+      "multiplicity": 96,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42003111",
+      "multiplicity": 96,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42003210",
+      "multiplicity": 576,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42003300",
+      "multiplicity": 144,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42004110",
+      "multiplicity": 288,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42004200",
+      "multiplicity": 144,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42102221",
+      "multiplicity": 192,
+      "columns": 42,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42103211",
+      "multiplicity": 576,
+      "columns": 23,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42103220",
+      "multiplicity": 576,
+      "columns": 10,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42103310",
+      "multiplicity": 576,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42104111",
+      "multiplicity": 192,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42104210",
+      "multiplicity": 576,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42112222",
+      "multiplicity": 24,
+      "columns": 184,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42113221",
+      "multiplicity": 288,
+      "columns": 94,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42113311",
+      "multiplicity": 144,
+      "columns": 51,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42113320",
+      "multiplicity": 288,
+      "columns": 21,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42114211",
+      "multiplicity": 144,
+      "columns": 22,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42202222",
+      "multiplicity": 24,
+      "columns": 85,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42203221",
+      "multiplicity": 288,
+      "columns": 42,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42203311",
+      "multiplicity": 144,
+      "columns": 23,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42203320",
+      "multiplicity": 288,
+      "columns": 10,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42204211",
+      "multiplicity": 288,
+      "columns": 10,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42204220",
+      "multiplicity": 144,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42213222",
+      "multiplicity": 96,
+      "columns": 174,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42213321",
+      "multiplicity": 288,
+      "columns": 91,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42213330",
+      "multiplicity": 96,
+      "columns": 21,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42214221",
+      "multiplicity": 144,
+      "columns": 39,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42223322",
+      "multiplicity": 48,
+      "columns": 150,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42223331",
+      "multiplicity": 32,
+      "columns": 82,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "42224222",
+      "multiplicity": 16,
+      "columns": 69,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43002221",
+      "multiplicity": 96,
+      "columns": 10,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43003211",
+      "multiplicity": 288,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43003220",
+      "multiplicity": 288,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43003310",
+      "multiplicity": 288,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43004111",
+      "multiplicity": 96,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43004210",
+      "multiplicity": 576,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43004300",
+      "multiplicity": 144,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43102222",
+      "multiplicity": 48,
+      "columns": 42,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43103221",
+      "multiplicity": 576,
+      "columns": 23,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43103311",
+      "multiplicity": 288,
+      "columns": 16,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43103320",
+      "multiplicity": 576,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43104211",
+      "multiplicity": 576,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43104220",
+      "multiplicity": 576,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43104310",
+      "multiplicity": 576,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43113222",
+      "multiplicity": 96,
+      "columns": 91,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43113321",
+      "multiplicity": 288,
+      "columns": 49,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43113330",
+      "multiplicity": 96,
+      "columns": 10,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43114221",
+      "multiplicity": 288,
+      "columns": 22,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43114311",
+      "multiplicity": 144,
+      "columns": 15,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43203222",
+      "multiplicity": 192,
+      "columns": 42,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43203321",
+      "multiplicity": 576,
+      "columns": 23,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43203330",
+      "multiplicity": 192,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43204221",
+      "multiplicity": 576,
+      "columns": 10,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43204311",
+      "multiplicity": 576,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43204320",
+      "multiplicity": 576,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43213322",
+      "multiplicity": 288,
+      "columns": 81,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43213331",
+      "multiplicity": 192,
+      "columns": 46,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43214222",
+      "multiplicity": 192,
+      "columns": 36,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43214321",
+      "multiplicity": 576,
+      "columns": 20,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43223332",
+      "multiplicity": 96,
+      "columns": 57,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43224322",
+      "multiplicity": 144,
+      "columns": 26,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43303322",
+      "multiplicity": 144,
+      "columns": 23,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43303331",
+      "multiplicity": 96,
+      "columns": 16,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43304222",
+      "multiplicity": 96,
+      "columns": 10,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43304321",
+      "multiplicity": 576,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43304330",
+      "multiplicity": 144,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43313332",
+      "multiplicity": 96,
+      "columns": 36,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43314322",
+      "multiplicity": 288,
+      "columns": 17,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43314331",
+      "multiplicity": 144,
+      "columns": 13,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43323333",
+      "multiplicity": 24,
+      "columns": 12,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "43324332",
+      "multiplicity": 144,
+      "columns": 7,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44002222",
+      "multiplicity": 12,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44003221",
+      "multiplicity": 144,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44003311",
+      "multiplicity": 72,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44003320",
+      "multiplicity": 144,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44004211",
+      "multiplicity": 144,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44004220",
+      "multiplicity": 144,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44004310",
+      "multiplicity": 288,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44004400",
+      "multiplicity": 36,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44103222",
+      "multiplicity": 96,
+      "columns": 10,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44103321",
+      "multiplicity": 288,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44103330",
+      "multiplicity": 96,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44104221",
+      "multiplicity": 288,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44104311",
+      "multiplicity": 288,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44104320",
+      "multiplicity": 576,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44104410",
+      "multiplicity": 144,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44113322",
+      "multiplicity": 72,
+      "columns": 18,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44113331",
+      "multiplicity": 48,
+      "columns": 9,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44114222",
+      "multiplicity": 48,
+      "columns": 9,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44114321",
+      "multiplicity": 288,
+      "columns": 5,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44114330",
+      "multiplicity": 144,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44114411",
+      "multiplicity": 36,
+      "columns": 2,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44203322",
+      "multiplicity": 144,
+      "columns": 10,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44203331",
+      "multiplicity": 96,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44204222",
+      "multiplicity": 96,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44204321",
+      "multiplicity": 576,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44204330",
+      "multiplicity": 288,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44204411",
+      "multiplicity": 144,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44204420",
+      "multiplicity": 144,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44213332",
+      "multiplicity": 96,
+      "columns": 15,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44214322",
+      "multiplicity": 288,
+      "columns": 7,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44214331",
+      "multiplicity": 288,
+      "columns": 5,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44214421",
+      "multiplicity": 144,
+      "columns": 2,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44223333",
+      "multiplicity": 12,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44224332",
+      "multiplicity": 144,
+      "columns": 4,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44224422",
+      "multiplicity": 36,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44303332",
+      "multiplicity": 96,
+      "columns": 6,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44304322",
+      "multiplicity": 288,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44304331",
+      "multiplicity": 288,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44304421",
+      "multiplicity": 288,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44304430",
+      "multiplicity": 144,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44313333",
+      "multiplicity": 24,
+      "columns": 4,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44314332",
+      "multiplicity": 288,
+      "columns": 3,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44314422",
+      "multiplicity": 144,
+      "columns": 2,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44314431",
+      "multiplicity": 144,
+      "columns": 2,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44403333",
+      "multiplicity": 8,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44404332",
+      "multiplicity": 96,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44404422",
+      "multiplicity": 48,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44404431",
+      "multiplicity": 96,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    },
+    {
+      "weight": "44404440",
+      "multiplicity": 16,
+      "columns": 1,
+      "nullity": 0,
+      "old_rank": 0,
+      "new": 0
+    }
+  ]
+}
